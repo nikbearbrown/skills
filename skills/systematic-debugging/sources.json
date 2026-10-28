@@ -1,6 +1,6 @@
 {
  "slug": "systematic-debugging",
- "summary": "It keeps the four-phase process of the version most others derive from (obra/superpowers), makes it stand alone, and removes claims no source backs up.",
+ "summary": "It keeps the four-phase process of the version most others derive from (obra/superpowers), makes it stand alone, removes claims no source backs up, and was extended on 2026-10-28 with the reproduction, ranking, regression-seam and safety material from a second lineage (mattpocock/skills and its copies).",
  "derivedFrom": [
   {
    "repo": "obra/superpowers",
@@ -34,6 +34,50 @@
    "role": "Added idea",
    "url": "https://github.com/lsy041015/orchestra/blob/d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5/skills/systematic-debugging/SKILL.md",
    "took": "when you were handed the work, report blocked with the evidence instead of making a fourth attempt."
+  },
+  {
+   "repo": "mattpocock/skills",
+   "path": "skills/engineering/diagnosing-bugs/SKILL.md",
+   "commit": "84fdeffd12f2ee307994d1eb6feb48173b6e0502",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Matt Pocock",
+   "sha256": "b9339b09ee3980808d8c5a35c7251b891b8b1e0036ec4ca37812b976ebddf6b6",
+   "role": "Added ideas",
+   "url": "https://github.com/mattpocock/skills/blob/84fdeffd12f2ee307994d1eb6feb48173b6e0502/skills/engineering/diagnosing-bugs/SKILL.md",
+   "took": "building a repeatable reproduction that fails for the reported symptom, shrinking it, raising the reproduction rate of a flaky bug, ranking several candidate causes by what each predicts, instrumentation hygiene (debugger first, targeted logs, one unique prefix), measuring a performance bug before fixing it, a regression test at a correct seam, finishing cleanly, and the rule against showing or logging secrets."
+  },
+  {
+   "repo": "dougborg/harness-kit",
+   "path": "claude-skills/diagnosing-bugs/SKILL.md",
+   "commit": "58d9239805b2c2c290c55a180cd3f539c928d802",
+   "license": "Apache-2.0",
+   "copyright": "",
+   "sha256": "9a38bc38bdb89f04a98465c10cb82774b5cd989f18dab26f6319704e3bca18dc",
+   "role": "Added ideas",
+   "url": "https://github.com/dougborg/harness-kit/blob/58d9239805b2c2c290c55a180cd3f539c928d802/claude-skills/diagnosing-bugs/SKILL.md",
+   "took": "listing every caller of the defective code before fixing so sibling callers are not left broken, and the procedure for a script a person runs and pastes back."
+  },
+  {
+   "repo": "haru3613/harness-ship",
+   "path": "skills/diagnose/SKILL.md",
+   "commit": "84b3e43fcf4e29b722bc63d8a716e1ec2036e187",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 haru3613",
+   "sha256": "a08cd0d25ce2bdbbe475646b5f19f37f51caf4eed7ac1417891740f275a5f5e8",
+   "role": "Added ideas",
+   "url": "https://github.com/haru3613/harness-ship/blob/84b3e43fcf4e29b722bc63d8a716e1ec2036e187/skills/diagnose/SKILL.md",
+   "took": "honest endings (inconclusive, and blocked when the only reproduction would be unsafe), never forcing an unsafe or production-only reproduction, re-checking a recurrence against the earlier diagnosis, and the diagnose-only mode."
+  },
+  {
+   "repo": "markusleben/ha-nova",
+   "path": "skills/diagnose/SKILL.md",
+   "commit": "3d26b72a3f51e6ab0c6ce420efbfa6799dd9787f",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Markus Leben",
+   "sha256": "165750147658a5df20f94997bde9f0d76eebedfe882415b5f9ce8d198ecfc4a0",
+   "role": "Added ideas",
+   "url": "https://github.com/markusleben/ha-nova/blob/3d26b72a3f51e6ab0c6ce420efbfa6799dd9787f/skills/diagnose/SKILL.md",
+   "took": "record the original value of anything changed temporarily and restore exactly that, and line up timestamps before blaming a log line."
   }
  ],
  "changed": [
@@ -42,12 +86,20 @@
   "Dropped every statistic. Upstream says \"95% of no-root-cause cases are incomplete investigation\", and older clones add a \"Real-World Impact\" table of timings and success rates. No source gives a basis for any of those numbers. The qualitative point is kept.",
   "Fixed upstream's dangling pointer \"see Phase 4.5\" (the section is Phase 4, step 5), and removed the \"superpowers:\" namespace on the skills it names.",
   "Replaced \"your human partner\" with \"the user\" or \"a person\", and the section of user catch-phrases with the same signals in neutral wording.",
-  "Removed the macOS code-signing example for boundary logging in favor of a description that works for any chain of components."
+  "Removed the macOS code-signing example for boundary logging in favor of a description that works for any chain of components.",
+  "Phase 1 now has a real reproduction step (done criteria, shrinking, flaky bugs, stop-and-ask when none can be built) where the first version had one line, and a performance branch.",
+  "Phase 3 now ranks candidate causes by what each predicts before testing one at a time; phase 4 adds the correct-seam rule, caller enumeration, and a cleanup step.",
+  "Added a rule against printing or logging secrets, because boundary logging in the first version could expose configuration values. One variant of the second lineage (leobbaroni/cockpit) had removed the equivalent rule from its source; this skill keeps it.",
+  "Shortened the excuses table out of the skill, since the red-flags list already says the same things."
  ],
  "dropped": [
   "The \"Real-World Impact\" timings and success rates found in older clones (see findings).",
   "The worktree hard-gate added by gylove1994/superpowers-deepseek-v4, which depends on a skill that is not here.",
-  "The Codex-delegation machinery of mzored/superpowers-cc-to-codex, which is tied to those tools."
+  "The Codex-delegation machinery of mzored/superpowers-cc-to-codex, which is tied to those tools.",
+  "Numeric thresholds in mattpocock/skills (100 repetitions, 1,000 random inputs, \"50% flaky is debuggable, 1% is not\", a 30-second versus 2-second loop) and its \"the bug is 90% fixed\" line: no basis is given for any of them.",
+  "The scripts/hitl-loop.template.sh file and the walkthrough skill that copies of mattpocock/skills point to; they were not in the download and are dangling there. The idea is kept as the host-neutral \"script a person runs\".",
+  "The .sixth-sense/learnings.jsonl ledger from dariovr1/sixth-sense, which writes a new file into the user's project without asking, and its Java, Spring and Gradle specifics.",
+  "The three unrelated diagnose skills in the same bundle (Windows plugin hooks, Home Assistant, a receipts-based workflow) apart from the two ideas credited above."
  ],
  "findings": [
   {
@@ -65,6 +117,22 @@
   {
    "repo": "phmatray/ai-migration-kit",
    "finding": "Names companion files (root-cause-tracing.md, defense-in-depth.md, condition-based-waiting.md, find-polluter.sh) and says they are in the same directory, but only SKILL.md was audited, so a lone copy points at files that are not there."
+  },
+  {
+   "repo": "mattpocock/skills",
+   "finding": "States \"the bug is 90% fixed\" and gives numeric thresholds as if they were rules, with no basis. Points to a hitl script, CONTEXT.md and the /improve-codebase-architecture skill that a lone copy lacks. Its Redact section is a strength."
+  },
+  {
+   "repo": "leobbaroni/cockpit",
+   "finding": "In its diagnosing-bugs, the Redact section of the original is removed while the step telling the agent to paste commands and outputs remains, which is a safety regression from the original."
+  },
+  {
+   "repo": "dariovr1/sixth-sense",
+   "finding": "Reads and appends .sixth-sense/learnings.jsonl, creating the file if absent, so it writes into the user's repository without asking."
+  },
+  {
+   "repo": "lilmgenius/win-hooks",
+   "finding": "Not general debugging: a Windows plugin-hook fixer whose Fix section runs a script that rewrites other plugins' hook files and a command that copies a backup over hooks.json with no confirmation step."
   }
  ],
  "examined": [
@@ -103,6 +171,34 @@
   {
    "repo": "thepragmaticbear/bearpaws",
    "note": "Upstream recast in XML tags and shortened."
+  },
+  {
+   "repo": "the-inconvenience-store/skills",
+   "note": "Byte-identical to mattpocock/skills (same SHA-256)."
+  },
+  {
+   "repo": "Bossmann007/cursor-kit",
+   "note": "A near copy of mattpocock/skills with punctuation changes and the last paragraph of the final phase removed."
+  },
+  {
+   "repo": "CapitalCantrip/quality-gates",
+   "note": "A near copy of mattpocock/skills; reads GLOSSARY.md where the original reads CONTEXT.md."
+  },
+  {
+   "repo": "MokeyBytes/capstan",
+   "note": "A near copy of mattpocock/skills ported to that tool's folders; the human-script step becomes a skill that is not in the download."
+  },
+  {
+   "repo": "helderberto/agent-skills",
+   "note": "A reworded variant of mattpocock/skills without the redaction rule; hands off to a skill that is not present."
+  },
+  {
+   "repo": "RollRollRoll/agent-toolkit",
+   "note": "A Chinese translation of mattpocock/skills (Apache-2.0), read and verified."
+  },
+  {
+   "repo": "dariovr1/sixth-sense",
+   "note": "A different skill with the same name, short and Java-specific, with a three-failures rule like this skill's. Only the narrowest-layer idea overlaps and is credited to dougborg."
   }
  ],
  "excluded": [

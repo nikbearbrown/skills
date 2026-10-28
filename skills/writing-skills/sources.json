@@ -1,0 +1,200 @@
+{
+ "slug": "writing-skills",
+ "summary": "It combines three lines of source that all teach authoring a SKILL.md: the test-against-a-baseline method (obra/superpowers and its forks), the concise-body and progressive-disclosure guide (the skill-creator text in langfuse/skills and netlify/context-and-tools), and the pruning and failure-mode reference (rengwu/wayfinder-maps). Most advice in these sources rests on the authors' experience, and the rewrite marks that advice as reported.",
+ "derivedFrom": [
+  {
+   "repo": "obra/superpowers",
+   "path": "skills/writing-skills/SKILL.md",
+   "commit": "44c9b2d6e889982ac18c27d05a19fefe335194e1",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Jesse Vincent",
+   "sha256": "d34db5c8aed6a4e0440132bd0613aace70a693ec7819d5637ad77481d8e10d1b",
+   "role": "Primary basis",
+   "url": "https://github.com/obra/superpowers/blob/44c9b2d6e889982ac18c27d05a19fefe335194e1/skills/writing-skills/SKILL.md",
+   "took": "the method of testing a skill by first running a fresh agent without it and recording what it does and the reasons it gives, writing the smallest guidance aimed at that, and rerunning; stopping if the agent already behaves; combined-pressure scenarios for rules the agent breaks under pressure; an excuse table and red-flag list; the table that matches the form of the guidance to the failure (rule broken under pressure, wrong output shape, omitted element, condition-dependent behavior); the advice that a description should not narrate the procedure; the create-or-not test (not for one-offs, project conventions or what a tool can enforce); the rule against narrative examples; and not using link syntax that loads a file automatically."
+  },
+  {
+   "repo": "langfuse/skills",
+   "path": ".cursor/skills/skill-creator/SKILL.md",
+   "commit": "4a77f3a0c1a15c6e1e62d0e060e0eabe74ad5bda",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Langfuse GmbH",
+   "sha256": "d57b6e3a44535b9c0ef454dad5c86f5df78185fc80a65c7092885b4b5e10f81b",
+   "role": "Primary basis",
+   "url": "https://github.com/langfuse/skills/blob/4a77f3a0c1a15c6e1e62d0e060e0eabe74ad5bda/.cursor/skills/skill-creator/SKILL.md",
+   "took": "the body-writing guidance from the Anthropic-style skill-creator text: be concise and add only what the agent lacks, match specificity to how fragile the task is, three-level loading (name and description, body, supporting files), keep references one level deep and say when to read each, bundle a script when the same code would be rewritten each time and run it, keep stray documentation out of the folder, and put the when-to-use information in the description because the body is not read before the skill is chosen. Start from concrete examples of use."
+  },
+  {
+   "repo": "netlify/context-and-tools",
+   "path": ".claude/skills/skill-creator/SKILL.md",
+   "commit": "132eadc5655f2043620ca2b8c294aa23e9d375b0",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Netlify",
+   "sha256": "dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf",
+   "role": "Added ideas",
+   "url": "https://github.com/netlify/context-and-tools/blob/132eadc5655f2043620ca2b8c294aa23e9d375b0/.claude/skills/skill-creator/SKILL.md",
+   "took": "from the longer, evaluation-oriented version of the same skill-creator: mine the current conversation when asked to turn a workflow into a skill, the tendency of descriptions to under-trigger, a with-skill versus without-skill comparison (or against a snapshot of the old version when editing), trigger tests made of realistic prompts including near-misses, tuning on part of the prompts and checking on held-out ones, explaining why instead of using capital-letter commands, generalizing from feedback instead of patching for the test examples, reading transcripts and bundling a helper that every run rewrites, the \"lack of surprise\" principle, subjective skills judged by a person, keeping the name when updating, and copying before editing."
+  },
+  {
+   "repo": "rengwu/wayfinder-maps",
+   "path": "skills/.optional/writing-great-skills/SKILL.md",
+   "commit": "94a3be97d937db06574c15515ad8c0cd23854ffd",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 John Goh",
+   "sha256": "83db90f9160ba104a756832c661f281f6b6b8cc8675336b9e88a56fec34125dd",
+   "role": "Added ideas",
+   "url": "https://github.com/rengwu/wayfinder-maps/blob/94a3be97d937db06574c15515ad8c0cd23854ffd/skills/.optional/writing-great-skills/SKILL.md",
+   "took": "from writing-great-skills: describe each distinct trigger once, give each step a checkable completion criterion, sharpen the criterion before splitting a sequence, say each thing once, delete whole no-op sentences, and the failure modes (premature completion, duplication, sediment, sprawl, no-op, negation), which informed the body rules and the diagnosis table. Its coined vocabulary and the invocation-mode mechanics were left out."
+  },
+  {
+   "repo": "vadimvitvickiy/vv-agent-kit",
+   "path": "skills/writing-skills/SKILL.md",
+   "commit": "a4771b1769092d155c9c2a603284ce4f5270fd67",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 vadimvitvickiy",
+   "sha256": "db4668c372a26b955f18b282e858da565f65f919cf63b332a682321c143ae860",
+   "role": "Added ideas",
+   "url": "https://github.com/vadimvitvickiy/vv-agent-kit/blob/a4771b1769092d155c9c2a603284ce4f5270fd67/skills/writing-skills/SKILL.md",
+   "took": "the table that decides whether guidance belongs in a skill, an instruction file, a hook or a validator (its agent row was left out) and the portability test (does the text stay true in another repository), every claim needs a basis you can state, name the interpreter when telling the agent to run a bundled script, test behavior and not only structure, and lead the description with the main case. Its listing-budget figures are mentioned only as reported."
+  },
+  {
+   "repo": "lsy041015/orchestra",
+   "path": "skills/writing-skills/SKILL.md",
+   "commit": "d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Jesse Vincent",
+   "sha256": "6b046711dddba122e2598ecb6c9eac4b98fd1b9f26622c58e33c258ceb3bdcf0",
+   "role": "Added ideas",
+   "url": "https://github.com/lsy041015/orchestra/blob/d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5/skills/writing-skills/SKILL.md",
+   "took": "do not invent a rule for a problem the baseline did not show, do not claim a scenario was run when it was only read or imagined, distinguish static inspection from behavioral evidence, read the existing skill and whatever calls it before changing it, remove contradictions instead of appending an override, and treat installing or publishing as a separate user-authorized step."
+  },
+  {
+   "repo": "jdforsythe/forge",
+   "path": "skills/skill-creator/SKILL.md",
+   "commit": "b192c5c3779ec6696e4ef258c4b9b631ba61bcbb",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Forge Contributors",
+   "sha256": "b1844bdf9d4651d279b2f36640febd1e101010fd0a1105f573e133fcf0bea0d9",
+   "role": "Added ideas",
+   "url": "https://github.com/jdforsythe/forge/blob/b192c5c3779ec6696e4ef258c4b9b631ba61bcbb/skills/skill-creator/SKILL.md",
+   "took": "that a description should use the words people actually type, including situation phrasing, and say what it is not for; that guidance written for older models may be unnecessary on current ones, so removals deserve testing (used in the editing section, marked as reported); and its practice of saying which numbers are design choices and not measurements, which the rewrite follows by marking advice as reported. Its vocabulary-payload and watchlist machinery was left out."
+  }
+ ],
+ "changed": [
+  "The description says what the skill does and when to use it, lists the phrases a person would type, and adds a \"not for\" clause. The shared obra text says a description should state only when to use the skill and never what it does; the Agent Skills specification page (read during this refactor through a fetch tool that summarizes pages) says it should describe both. The rewrite names the outcome in a clause and keeps the procedure out, which satisfies both.",
+  "\"Write skill before testing? Delete it. Start over. Delete means delete\" became \"keep a copy of the current version; do not delete or overwrite the user's version without asking\". Taken literally the original destroys the user's own edits.",
+  "Rewritten as one self-contained file. The TDD mapping, the dependence on a separate test-driven-development skill, the sibling files, the packaging and evaluation scripts, host directory paths and plugin prefixes were removed.",
+  "The Graphviz flowcharts, custom XML-style tags and good-or-bad markup became tables, lists and plain labels.",
+  "Numeric targets that the sources give without a basis (word counts per skill type, 3 to 5 examples, 5 or more repetitions, 20 trigger queries, a 60/40 split, 3 runs per query, 5 iterations, 15 to 30 vocabulary terms) were replaced with qualitative statements. The kept figures are the 1,024-character description limit, the 64-character name limit, and the roughly 500-line, roughly 5,000-token body recommendation, which the Agent Skills specification page states.",
+  "Advice that rests on one anecdote, or on a claim about one host's behavior, is marked \"reported\" in the skill. A short paragraph near the top tells the reader how far to trust the advice.",
+  "Added by the rewriter, from reading across the sources: a symptom-to-cause diagnosis table; \"never write 'delete it and start over' about work the user owns\"; and \"destructive steps happen only on the user's explicit request\" in the checklist."
+ ],
+ "dropped": [
+  "The TDD-for-documentation framing, the iron law, and the persuasion-principles citations (Cialdini 2021, Meincke et al. 2025) whose supporting file is not in the download, from obra/superpowers.",
+  "The \"50-100x context savings\" and \"15 min testing saves hours\" statements from obra/superpowers, which have no stated basis.",
+  "The Graphviz conventions, the render script, the discovery-workflow section and the skill-types taxonomy from obra/superpowers.",
+  "Packaging into a .skill archive, init and package scripts, the evaluation viewer, benchmark aggregation, the description-optimization loop and the Claude.ai and Cowork instructions from netlify/context-and-tools and langfuse/skills, because their scripts and helper files are not in the download.",
+  "The coined vocabulary (context load, cognitive load, leading words and the rest), the invocation-mode mechanics, and the suggestion to replace restatements with single pretrained words, from rengwu/wayfinder-maps. The glossary it defers to is not in the download and the sources give no test of the leading-words idea.",
+  "Plugin-specific parts of vv-agent-kit (its validators, version bump, skill namespaces and hook file), the worker restrictions of lsy041015/orchestra, and the library index and usage log of jdforsythe/forge.",
+  "The Evolution Score, the 6-lens framework and the regression-questioning rounds in gzupark/claude-plugin-pack, which come with invented thresholds."
+ ],
+ "findings": [
+  {
+   "repo": "obra/superpowers",
+   "finding": "Depends on files that are not in the download: codex-tools.md and gemini-tools.md (under ../using-superpowers), anthropic-best-practices.md, testing-skills-with-subagents.md, persuasion-principles.md, graphviz-conventions.dot and render-graphs.js; it uses the superpowers: prefix, a Graphviz block and <Good>/<Bad> tags, and tells the reader to create a todo for each checklist item. It gives \"50-100x context savings\", \"15 min testing saves hours\" and \"200k+ context\" (for @ links) with no basis, and says wording tests produced \"fully separated distributions\" without giving data. The claim that a workflow-summarizing description makes the agent skip the body rests on one anecdote of a review that ran once instead of twice. \"Write skill before testing? Delete it\" applies to edits of existing skills as well, so followed literally it deletes a user's work. Its rule that a description states only when to use the skill differs from the Agent Skills specification page, which says the description should say what the skill does and when to use it."
+  },
+  {
+   "repo": "langfuse/skills",
+   "finding": "The frontmatter says license: Complete terms in LICENSE.txt, but no LICENSE.txt is in the downloaded file, and the identical bytes are labeled MIT in this repository and Apache-2.0 in neondatabase/postgres-skills, so the original license of the text is unclear from these files. It tells the author to run init_skill.py and package_skill.py and to read references/workflows.md and references/output-patterns.md, none of which are in the download. It says only name and description are read and \"Do not include any other fields in YAML frontmatter\" while the same file describes license, metadata and compatibility as optional fields and uses license itself."
+  },
+  {
+   "repo": "netlify/context-and-tools",
+   "finding": "Relies on files and tools that are not in the download (eval-viewer/generate_review.py, agents/grader.md, agents/comparator.md, agents/analyzer.md, references/schemas.md, assets/eval_review.html, scripts for benchmarking, the description loop and packaging) and on specific hosts (Claude.ai, Cowork, Claude Code, a claude -p command, a present_files tool). Its numbers (20 queries, a 60/40 split, 3 runs per query, 5 iterations) are procedure settings with no stated basis. It warns that capital-letter ALWAYS or NEVER is a yellow flag, yet uses \"ALWAYS use this exact template\" in an example and \"GENERATE THE EVAL VIEWER *BEFORE*...\" in capitals later. It states that the agent only consults skills for tasks it cannot easily handle itself without giving a basis. It also contains an aside about creating \"billions a year in economic value\" that bears on nothing the skill asks."
+  },
+  {
+   "repo": "rengwu/wayfinder-maps",
+   "finding": "Defers the meaning of its bold coined terms to GLOSSARY.md, which is not in the download, so a lone copy cannot be fully understood. The frontmatter sets disable-model-invocation, so the skill is meant to be typed by hand. Its \"Negation\" rule (prohibitions backfire; state the positive) differs from obra/superpowers, which scopes prohibitions to rules the agent breaks under pressure; which is right for a given case is unclear. The leading-words advice is the author's claim, with no test given."
+  },
+  {
+   "repo": "vadimvitvickiy/vv-agent-kit",
+   "finding": "Written for one plugin: it refers to references/frontmatter.md, hooks/using-vvkit.md, ./scripts/validate.sh, claude plugin validate and a vvkit: prefix, none of which are in the download. It states a listing budget of about 1% of the context window and that about the first 5,000 tokens of a skill are kept after compaction, with no source in the file. Its example \"200 owners produced 209 initialisations and 201 distinct objects\" is given without context."
+  },
+  {
+   "repo": "lsy041015/orchestra",
+   "finding": "Tied to its own edition: it uses the orchestra: prefix, points to anthropic-best-practices.md (not in the download), and forbids creating evaluator or analyst agents, so its baseline step is written around that restriction."
+  },
+  {
+   "repo": "jdforsythe/forge",
+   "finding": "Points to references/skill-principles.md and skill-template.md (not in the download) and to its own Mission Planner, Agent Creator and library index. It states platform facts (a 1,536-character truncation, a listing budget of about 1% of the context window, about 5K tokens kept after compaction, and that a reasoning-echo instruction can trigger a refusal on a named model) with no source in the file. It does state that its numeric ranges are design standards and not measured thresholds."
+  },
+  {
+   "repo": "gzupark/claude-plugin-pack",
+   "finding": "A condensed fork of the langfuse skill-creator text that adds an Evolution Score with a recommended threshold of 7+, a 6-lens framework and regression-questioning rounds (stop after 3 empty rounds or 7 rounds), none with a stated basis. It also adds a run.sh wrapper and references (analysis-lenses.md, regression-questioning.md and others) that are not in the download."
+  },
+  {
+   "repo": "gylove1994/superpowers-deepseek-v4",
+   "finding": "An older-looking variant of the obra text (about 89% similar by word comparison) without its \"Match the Form to the Failure\" and micro-test sections. It adds an instruction to invoke a confirming-worktree-before-edit skill that is not part of this skill, renames the prefix to superpowers-deepseek-v4:, and links two files with @ while the same text says @ links force-load files and should not be used."
+  },
+  {
+   "repo": "miroo93/dev-workflows",
+   "finding": "The same older-looking variant of the obra text (about 89% similar by word comparison), vendored with an attribution comment that says its cross-references resolve only when the superpowers plugin is installed. It also uses @ links in the sections that say not to."
+  },
+  {
+   "repo": "thepragmaticbear/bearpaws",
+   "finding": "Recasts a condensed obra text in a custom XML tag set with a closed whitelist, which most hosts will not render as structure, and uses a bp: prefix. It says agents treat an include tag as advisory (a finding it labels Phase 1) without giving the evidence."
+  }
+ ],
+ "examined": [
+  {
+   "repo": "neondatabase/postgres-skills",
+   "note": "Byte-identical to langfuse/skills (same SHA-256), declared Apache-2.0 in this repository against MIT for the other copy."
+  },
+  {
+   "repo": "teamniteo/hakuto",
+   "note": "Byte-identical to netlify/context-and-tools (same SHA-256)."
+  },
+  {
+   "repo": "SummerSec/SumSec-Skills",
+   "note": "Byte-identical to netlify/context-and-tools (same SHA-256)."
+  },
+  {
+   "repo": "TikTzuki/project-templates",
+   "note": "An edit of the langfuse skill-creator text (about 93% similar by word comparison) retargeted to Codex wording. It adds naming rules (lowercase letters, digits and hyphens, under 64 characters, folder named after the skill) and options on the init script. The naming limits match what the rewrite uses."
+  },
+  {
+   "repo": "gzupark/claude-plugin-pack",
+   "note": "A condensed fork of the langfuse skill-creator text with an added scoring system; see the findings. Nothing taken."
+  },
+  {
+   "repo": "gylove1994/superpowers-deepseek-v4",
+   "note": "An older-looking variant of the obra text; see the findings. Nothing taken."
+  },
+  {
+   "repo": "miroo93/dev-workflows",
+   "note": "An older-looking variant of the obra text, vendored with attribution; see the findings. Nothing taken."
+  },
+  {
+   "repo": "jnmetacode/superpowers-zh",
+   "note": "A Chinese translation of the obra text. Its section headings follow the obra file's one for one, including the Match-the-Form and micro-test sections, and I read the opening sections. It adds version, license and metadata keys to the frontmatter."
+  },
+  {
+   "repo": "toy-crane/skills",
+   "note": "Near-identical to the wayfinder-maps writing-great-skills text (about 99% similar by word comparison, 0.988 by a word-level matcher). It differs in the two invocation-mechanics lines, which here name disable-model-invocation directly, and in an added metadata key marking it internal."
+  },
+  {
+   "repo": "thepragmaticbear/bearpaws",
+   "note": "A condensed recast of the obra text in custom tags; see the findings. Nothing taken."
+  }
+ ],
+ "excluded": [
+  {
+   "repo": "orkeren21/shipshape",
+   "why": "no license declared"
+  },
+  {
+   "repo": "summersec/sumsec-skills",
+   "why": "Apache-2.0 as recorded in the bundle's excluded list. That license is permissive, and the same repository name differing only in letter case is among the bundle's members as SummerSec/SumSec-Skills (examined here, byte-identical to netlify/context-and-tools), so this looks like a duplicate listing; why it was excluded is unclear. Nothing was taken from this entry."
+  }
+ ],
+ "refactored": "2026-10-20"
+}

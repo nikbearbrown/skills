@@ -52,7 +52,8 @@
   "The reviewer can be another agent, a fresh session or a person. Upstream and every variant assume a particular subagent type.",
   "Upstream's reviewer template lived in a separate file (code-reviewer.md). Its content is replaced by a short brief and a list of what a good review contains, written inline, so the skill stands alone. The template file itself was not read.",
   "Added a severity table with what to do at each level.",
-  "Removed the \"superpowers\" paths and namespaces from the example."
+  "Removed the \"superpowers\" paths and namespaces from the example.",
+  "Added a pointer to performing-code-review for a high-stakes change that warrants more than one independent review (2026-10-28)."
  ],
  "dropped": [
   "The red-team agent and the automatic fix pipeline from brunob54/superpowers-orchestrator, which need that repository's agents.",

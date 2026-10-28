@@ -1,0 +1,162 @@
+{
+ "slug": "executing-plans",
+ "summary": "It keeps the short, strict skeleton of the version most others copy (obra/superpowers: review the plan critically, follow it, verify, stop when blocked) and adds what the variants found missing: a triage for failing checks, a safe handling of the user's uncommitted work, a rule for risky steps, and a closing report.",
+ "derivedFrom": [
+  {
+   "repo": "obra/superpowers",
+   "path": "skills/executing-plans/SKILL.md",
+   "commit": "44c9b2d6e889982ac18c27d05a19fefe335194e1",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Jesse Vincent",
+   "sha256": "c4c3d8b628c51114cd165fb8246fe02744cd8be180032328391252e653028d9b",
+   "role": "Primary basis",
+   "url": "https://github.com/obra/superpowers/blob/44c9b2d6e889982ac18c27d05a19fefe335194e1/skills/executing-plans/SKILL.md",
+   "took": "load the plan and review it critically, raising concerns with the user before starting; follow the steps as written and run the stated verifications; stop and ask instead of guessing when blocked, when an instruction is unclear, or when verification keeps failing; return to review when the plan changes; never start on the main or master branch without the user's consent; finish by letting the user choose how to integrate the work."
+  },
+  {
+   "repo": "lsy041015/orchestra",
+   "path": "skills/executing-plans/SKILL.md",
+   "commit": "d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Jesse Vincent",
+   "sha256": "ae68fb81ce33a578bf7d9f5cc4846724d88da8c6123b3d095bebc6d6a80681f1",
+   "role": "Added ideas",
+   "url": "https://github.com/lsy041015/orchestra/blob/d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5/skills/executing-plans/SKILL.md",
+   "took": "do not stop between tasks to ask whether to continue, but do stop for irreversible, security-sensitive or externally visible operations; inspect your own diff against the task after each task; when the plan is wrong, record a short ruling instead of silently rewriting requirements; preserve the user's unrelated edits; report the real commands and output, including limits and unresolved findings."
+  },
+  {
+   "repo": "yimwoo/hotl-plugin",
+   "path": "skills/executing-plans/SKILL.md",
+   "commit": "d86bf87181adcef822c091f544c0a313ddbb40a7",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 yimwoo",
+   "sha256": "0ce9ded0721e6f29bbfe6674be30c25dbf532c2dc6a13bbacb537d501c4389e6",
+   "role": "Added ideas",
+   "url": "https://github.com/yimwoo/hotl-plugin/blob/d86bf87181adcef822c091f544c0a313ddbb40a7/skills/executing-plans/SKILL.md",
+   "took": "check the working tree before starting and never stash or discard silently (\"hidden state mutation weakens governance\"); pause at checkpoints only as the user or plan asks; a sensitive step needs approval at the time it runs, and an interrupted effect is inspected and reconciled instead of replayed; never skip a failed step silently; a final review before declaring completion. Its runtime, scripts and branch-naming machinery were left out."
+  },
+  {
+   "repo": "brunob54/superpowers-orchestrator",
+   "path": "skills/executing-plans/SKILL.md",
+   "commit": "90017a876a4d044934c9adcc7844a8cf1e34044d",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Jesse Vincent",
+   "sha256": "24e1a78302c41cea695b44a9bf2935427d338f5890c457c1c97c0d6fc5978010",
+   "role": "Added ideas",
+   "url": "https://github.com/brunob54/superpowers-orchestrator/blob/90017a876a4d044934c9adcc7844a8cf1e34044d/skills/executing-plans/SKILL.md",
+   "took": "stop after two failed attempts at the same step and reassess rather than forcing a third; keep edits scoped to the current task; do not skip plan steps without the user's approval of the deviation; do not claim completion without fresh command output."
+  },
+  {
+   "repo": "jnmetacode/superpowers-zh",
+   "path": "skills/executing-plans/SKILL.md",
+   "commit": "441d024cd648426ac432d805190c48df1876bb10",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 jnMetaCode",
+   "sha256": "1b25bb251f226897ce8dcae888748efa25c6931d37e8c1f3f61a543571fa3e68",
+   "role": "Added ideas",
+   "url": "https://github.com/jnmetacode/superpowers-zh/blob/441d024cd648426ac432d805190c48df1876bb10/skills/executing-plans/SKILL.md",
+   "took": "read in Chinese. The file marks these as its own additions to the translated upstream: review checks on the plan (steps out of dependency order, verification that is too vague to run, unstated environment assumptions), a triage for a failing check (implementation bug, wrong test, or wrong plan, each with its own action), and an execution report that lists deviations from the plan."
+  },
+  {
+   "repo": "sitien173/superpowers-ccg",
+   "path": "skills/executing-plans/SKILL.md",
+   "commit": "0d4e1d63ff6351a26d0990e21f4ad640af16d9fd",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Jesse Vincent",
+   "sha256": "882a1531332a80d371dca703b84c07aebed600a38a3ce5bab8a2d493725b92a6",
+   "role": "Added ideas",
+   "url": "https://github.com/sitien173/superpowers-ccg/blob/0d4e1d63ff6351a26d0990e21f4ad640af16d9fd/skills/executing-plans/SKILL.md",
+   "took": "reconcile the recorded progress with the real state of the repository before resuming, and never reconcile conflicting state by resetting files. Its OpenMCP phases, handover file and job routing were left out."
+  },
+  {
+   "repo": "thepragmaticbear/bearpaws",
+   "path": "skills/executing-plans/SKILL.md",
+   "commit": "9141dd043814d5e5c292d5d9c619adbdffdc4a05",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Jesse Vincent",
+   "sha256": "43447bfe790664b173333585be7514ed7d3607c499a897585137743e36e74f30",
+   "role": "Added ideas",
+   "url": "https://github.com/thepragmaticbear/bearpaws/blob/9141dd043814d5e5c292d5d9c619adbdffdc4a05/skills/executing-plans/SKILL.md",
+   "took": "if the approved plan exists only in the session, save it to a file before the first change."
+  }
+ ],
+ "changed": [
+  "The description now says what the skill does, lists the phrases that should trigger it, and says what it is not for. The upstream description says \"in a separate session with review checkpoints\", which the upstream body does not match (see findings).",
+  "Rewritten as one self-contained file: no references to a using-git-worktrees skill, a finishing skill, a subagent skill, a platform-references folder or a task-list tool. Workspace safety and the closing choices are written out inline.",
+  "Dropped the product note telling the agent to inform the user that the toolkit works much better with subagents; no source gives evidence for it.",
+  "Checkpoint cadence is left to the user or plan. Upstream's body has none, one variant pauses every 3 tasks, another does not stop between tasks; none states a basis for a number. The two-failed-attempts cap is kept as a stated default, not a measured limit.",
+  "Added the failing-check triage (fix the implementation, fix the test and say so, or stop and correct the plan), a rule for risky steps, a report shape, and an example of how to raise concerns about a plan.",
+  "Made it explicit that the agent never merges, pushes or discards on its own and keeps the plan file until the handoff is finished."
+ ],
+ "dropped": [
+  "Runtime state files, owner tokens, heartbeats, action receipts and budget checks from yimwoo/hotl-plugin.",
+  "Ledger scripts and worker presets from lsy041015/orchestra.",
+  "Mandatory Session: and Stage: commit trailers from brunob54/superpowers-orchestrator, which impose a commit format the user did not ask for.",
+  "The frontend-design hand-off for UI tasks in brunob54/superpowers-orchestrator, because it names a skill that is not in this repository.",
+  "OpenMCP gates, phase directories and handover schema from sitien173/superpowers-ccg.",
+  "A pause after every third task (hotl-plugin and one Chinese variant), because no source gives a basis for the number."
+ ],
+ "findings": [
+  {
+   "repo": "obra/superpowers",
+   "finding": "The description promises \"review checkpoints\" and \"a separate session\", but the body has no checkpoints (it executes every task and stops only on blockers), and writing-plans in the same repository offers this skill as the inline option in the current session. It names three namespaced skills (worktrees, subagent-driven development, finishing a branch), points at a per-platform references folder that a lone copy lacks, and tells the agent to advertise that the toolkit works better with subagents."
+  },
+  {
+   "repo": "yimwoo/hotl-plugin",
+   "finding": "Not self-contained: it needs the hotl-rt runtime, several shell scripts, workflow file conventions and a Branch/Worktree preflight tied to a helper script, and it pauses after every 3 tasks with no stated basis. Its no-auto-stash rule and its handling of uncertain effects are careful."
+  },
+  {
+   "repo": "gylove1994/superpowers-deepseek-v4",
+   "finding": "Upstream's text with a worktree-consent skill and a list of required companion skills added; it keeps the claim that quality is significantly higher with subagents, with no basis stated."
+  },
+  {
+   "repo": "thepragmaticbear/bearpaws",
+   "finding": "Upstream recast in XML-style tags, with namespaced integration skills. It repeats the \"quality is significantly higher\" claim for subagents without a stated basis."
+  },
+  {
+   "repo": "brunob54/superpowers-orchestrator",
+   "finding": "Uses a Graphviz block, requires commit trailers on every commit, routes UI work to a skill it does not include, and names a worktree skill and a finishing skill that are not in the bundle."
+  },
+  {
+   "repo": "lsy041015/orchestra",
+   "finding": "Calls scripts (sdd-workspace, task-start, task-done) that belong to another skill and a ledger convention that a lone copy lacks, plus namespaced skills throughout. Its rule not to stop between tasks differs from the pause after every 3 tasks in yimwoo/hotl-plugin; this reads as a design choice, not a flaw."
+  },
+  {
+   "repo": "jnmetacode/superpowers-zh",
+   "finding": "Declares inside the file which sections are additions to upstream. Uses a task-list tool and namespaced skills, and the sample report uses emoji check marks."
+  },
+  {
+   "repo": "sitien173/superpowers-ccg",
+   "finding": "Runs only for a folder-layout plan with a PLAN.md and a .handover.md, loads another skill first and needs OpenMCP; it cannot be used without that tooling."
+  }
+ ],
+ "examined": [
+  {
+   "repo": "gylove1994/superpowers-deepseek-v4",
+   "note": "Upstream's text with a worktree-consent step and a list of required companion skills added; no ideas that are not already in the sources used."
+  },
+  {
+   "repo": "leodorareluctant259/superpowers-zh",
+   "note": "A Chinese variant of the same translation, with its own additions: a checkpoint after every 3 tasks and a handling-failures step. Same job as the jnmetacode copy; the checkpoint figure has no stated basis, so it was not used."
+  }
+ ],
+ "excluded": [
+  {
+   "repo": "Fintama/swisper-superpowers",
+   "why": "no license declared"
+  },
+  {
+   "repo": "FlameMida/spec-dev",
+   "why": "no license declared"
+  },
+  {
+   "repo": "Athyrr/aikit",
+   "why": "no license declared"
+  },
+  {
+   "repo": "Itzalive/resistance-ai",
+   "why": "no license declared"
+  }
+ ],
+ "refactored": "2026-10-20"
+}

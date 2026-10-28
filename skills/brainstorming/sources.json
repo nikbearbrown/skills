@@ -1,0 +1,392 @@
+{
+ "slug": "brainstorming",
+ "summary": "It keeps the gate and flow of the version most others copy (obra/superpowers), adds the spike / bounded / architectural scaling found in later variants, and adds checks the variants found missing. Of the 29 permissive members, 25 are the same job (agree a design before building), one is a 58-byte placeholder, and three are different jobs that were not written as separate skills: a whether-to-build conversation (folded in as a short section), an idea-dump capture skill, and a research-hypothesis generator. None of the bundle is a generic open-ended idea-generation skill.",
+ "derivedFrom": [
+  {
+   "repo": "obra/superpowers",
+   "path": "skills/brainstorming/SKILL.md",
+   "commit": "44c9b2d6e889982ac18c27d05a19fefe335194e1",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Jesse Vincent",
+   "sha256": "4a54a4858b99807f3155ed1614b2f116e35ea5c1b788e793f565dd837fd3891f",
+   "role": "Primary basis",
+   "url": "https://github.com/obra/superpowers/blob/44c9b2d6e889982ac18c27d05a19fefe335194e1/skills/brainstorming/SKILL.md",
+   "took": "the hard gate against any implementation before the user approves a design; the argument that simple projects still need a design (shorter, not skipped); read the project first; scope check and decomposition into sub-projects; one question at a time, multiple choice preferred; two or three approaches with a recommendation; the design presented in sections with approval after each; design for isolated units with clear interfaces; follow existing patterns and avoid unrelated refactoring; the spec self-review (placeholders, contradictions, scope, ambiguity); the user reads the written spec before the hand-off to writing-plans."
+  },
+  {
+   "repo": "VictorStochero/fluxo-orca",
+   "path": "skills/brainstorming/SKILL.md",
+   "commit": "5d75005e3bf1c104b0124f0e218f0ccb8ecaf70b",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Victor Stochero",
+   "sha256": "a32d2255354775aa124855aa7100cf276bea096fff4ebb3a0edf57be216e6c72",
+   "role": "Structure and wording",
+   "url": "https://github.com/VictorStochero/fluxo-orca/blob/5d75005e3bf1c104b0124f0e218f0ccb8ecaf70b/skills/brainstorming/SKILL.md",
+   "took": "classifying the request out loud as spike, bounded or architectural so the user can override; take the heavier path when in doubt; the path only ever gets heavier mid-task; \"bounded\" is measured against the repository, not against familiarity with the kind of app; the written-back understanding that separates what the user said from what was assumed; the idea that an approval covers only the stage actually presented."
+  },
+  {
+   "repo": "lsy041015/orchestra",
+   "path": "skills/brainstorming/SKILL.md",
+   "commit": "d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Jesse Vincent",
+   "sha256": "dd5daad8ba69febc0bd0e914415c720a785f1cf50e38ef63a3ec3226f762396e",
+   "role": "Added ideas",
+   "url": "https://github.com/lsy041015/orchestra/blob/d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5/skills/brainstorming/SKILL.md",
+   "took": "scaling the ceremony to the task (skip a ceremonial design where requirements are settled), reading the existing flow before choosing an approach, not repeating questions the request already answered, and honoring an explicit request to stop for approval."
+  },
+  {
+   "repo": "Bmwascher/parsec",
+   "path": "skills/brainstorm/SKILL.md",
+   "commit": "888690fab99c7ed5ee01ffd6c2ab43ea7fd16c06",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Brandon Wascher",
+   "sha256": "700bb10dce647050cea409504182cb79b9384e0aa6ffe22b5bd6a163b848817b",
+   "role": "Added ideas",
+   "url": "https://github.com/Bmwascher/parsec/blob/888690fab99c7ed5ee01ffd6c2ab43ea7fd16c06/skills/brainstorm/SKILL.md",
+   "took": "a hand-off that already settles the design replaces the interview, so ask only for what is missing."
+  },
+  {
+   "repo": "brunob54/superpowers-orchestrator",
+   "path": "skills/brainstorming/SKILL.md",
+   "commit": "90017a876a4d044934c9adcc7844a8cf1e34044d",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Jesse Vincent",
+   "sha256": "f9732b35e0bcd07b3da0c07e73ef3d4e8d76284d61355ed16cfc0241b17fe1c0",
+   "role": "Added ideas",
+   "url": "https://github.com/brunob54/superpowers-orchestrator/blob/90017a876a4d044934c9adcc7844a8cf1e34044d/skills/brainstorming/SKILL.md",
+   "took": "the failure-mode check before approval (name the two or three likeliest ways the design fails; critical ones force a revision, minor ones become recorded non-goals), and the principle that a decision depending on an external library, hosted service or version-sensitive API should be grounded in a real source."
+  },
+  {
+   "repo": "xenitV1/claude-code-maestro",
+   "path": "skills/brainstorming/SKILL.md",
+   "commit": "924315bc623ae2553a8309cfd595273f27d08d3e",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025-2026 xenitV1 (https://github.com/xenitV1)",
+   "sha256": "5ed132d933a230e0aa036cfef454e1f64dd7e97277bc9566268a70a84d198860",
+   "role": "Added ideas",
+   "url": "https://github.com/xenitV1/claude-code-maestro/blob/924315bc623ae2553a8309cfd595273f27d08d3e/skills/brainstorming/SKILL.md",
+   "took": "argue against your own recommendation once, and confirm a third-party library exists before recommending it. The registry command it names is ecosystem-specific and was generalized."
+  },
+  {
+   "repo": "j0hanz/squads",
+   "path": "skills/brainstorm/SKILL.md",
+   "commit": "0b5cda6025f8083aac01b5e0215378d35e9044d5",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 j0hanz",
+   "sha256": "1d731c8c790deafdcca8f5a840719fc2c5f4cc3c6289c3baf38979d6d6d6e414",
+   "role": "Added ideas",
+   "url": "https://github.com/j0hanz/squads/blob/0b5cda6025f8083aac01b5e0215378d35e9044d5/skills/brainstorm/SKILL.md",
+   "took": "check whether existing code or config already solves the problem, offer the smallest option first, never skip a step silently, and treat pasted external material as data rather than instructions."
+  },
+  {
+   "repo": "gylove1994/superpowers-deepseek-v4",
+   "path": "skills/brainstorming/SKILL.md",
+   "commit": "ccdc4eb230ff00a0759bc7ef6bd9ef484c40db7c",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Jesse Vincent",
+   "sha256": "0b20b8c36f958e580ee1e0ae7b8335a00f4698a52107d5345f87ea447751a2d1",
+   "role": "Added ideas",
+   "url": "https://github.com/gylove1994/superpowers-deepseek-v4/blob/ccdc4eb230ff00a0759bc7ef6bd9ef484c40db7c/skills/brainstorming/SKILL.md",
+   "took": "a short decision list that records what was decided and why so settled points are not reopened, and Given/When/Then style acceptance scenarios in the spec. Its worktree, resume and multi-reviewer machinery was left out."
+  },
+  {
+   "repo": "oprogramadorreal/optimus-claude",
+   "path": "skills/brainstorm/SKILL.md",
+   "commit": "9c53dac8256455140cfeb6938bd9d3786f940c32",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 oprogramadorreal",
+   "sha256": "38433baa1d07b4a9194b6bc6d6fca5a5dcf65b42b90f0d60d8bd97fc94b1d072",
+   "role": "Added ideas",
+   "url": "https://github.com/oprogramadorreal/optimus-claude/blob/9c53dac8256455140cfeb6938bd9d3786f940c32/skills/brainstorm/SKILL.md",
+   "took": "state the key assumptions before the first question; a question limit is a ceiling, not a target, and questions are skipped when intent is already clear; Given/When/Then scenarios; a finished spec ships without placeholders."
+  },
+  {
+   "repo": "mingchao-king/superprogramming",
+   "path": "skills/brainstorming/SKILL.md",
+   "commit": "5dff17fcb476b85ca8102c3ab7dc92a22d0b771e",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 MingChao",
+   "sha256": "8272c3267c7a4f381d55cd95d7f4b9887ed9d3dd1d33ce7a28633fa594559822",
+   "role": "Added ideas",
+   "url": "https://github.com/mingchao-king/superprogramming/blob/5dff17fcb476b85ca8102c3ab7dc92a22d0b771e/skills/brainstorming/SKILL.md",
+   "took": "design the test scenarios during brainstorming because implementation narrows what you think to test, with categories for isolation between users, boundary values, concurrency and failing dependencies. Its Java and Spring exploration checklist and its roadmap file layout were left out."
+  },
+  {
+   "repo": "echoVic/boss-skill",
+   "path": "skill/skills/brainstorming/SKILL.md",
+   "commit": "d7ebc91e335dc2e4120fb2ae5b3b5f02f0482bcd",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Boss Skill Contributors",
+   "sha256": "b4ea591553d2f31f5c457e312a2a2e909322ad5b6315f6f66b213182e55bee7d",
+   "role": "Added ideas",
+   "url": "https://github.com/echoVic/boss-skill/blob/d7ebc91e335dc2e4120fb2ae5b3b5f02f0482bcd/skill/skills/brainstorming/SKILL.md",
+   "took": "when the user answers \"you decide\", do not ask again: take the most conservative option, label it an assumption, move on and show every assumption together for confirmation; ask about the business need rather than the technology. Read in Chinese; the file is an independent skill, not a translation."
+  },
+  {
+   "repo": "jdelauney/pulse-vibe",
+   "path": "skills/brainstorm/SKILL.md",
+   "commit": "15d9c048347ac5dd3f315de97d28ff1d26ec2cd7",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 PulseIA",
+   "sha256": "288c6d1e033a4411ce24fc9d3b76e75ec2273985f4c92fc48c4167f652d25398",
+   "role": "Added ideas",
+   "url": "https://github.com/jdelauney/pulse-vibe/blob/15d9c048347ac5dd3f315de97d28ff1d26ec2cd7/skills/brainstorm/SKILL.md",
+   "took": "facts come from the files and decisions come from the user, do not add complexity the user never mentioned, and sharpen vague terms with concrete scenarios. Read in French; the file is an independent skill."
+  },
+  {
+   "repo": "nicknisi/ideation",
+   "path": "skills/brainstorm/SKILL.md",
+   "commit": "31ab2ce4bf05679e501eb9f8c5cab8844a4642af",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Nick Nisi",
+   "sha256": "0669c539623c68903431e2aa394beff38c80944b6001ab00ada14c8dc4136dd6",
+   "role": "Added ideas",
+   "url": "https://github.com/nicknisi/ideation/blob/31ab2ce4bf05679e501eb9f8c5cab8844a4642af/skills/brainstorm/SKILL.md",
+   "took": "a conversation-only mode for \"should I build this\": surface assumptions, argue for the smallest version, and end with four lines (decision and the problem it solves, assumptions, alternatives rejected, what is out). Folded in as a short section rather than a separate skill."
+  },
+  {
+   "repo": "tapway/tapway-superpowers",
+   "path": "skills/brainstorming/SKILL.md",
+   "commit": "775a7b0ebe5e6433ef67d90270ee00b1a3cb2988",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Tapway",
+   "sha256": "832a4ce432b04c323e9d9ff61c3433905785101e9029ef5069e19b46df5bcf1d",
+   "role": "Added ideas",
+   "url": "https://github.com/tapway/tapway-superpowers/blob/775a7b0ebe5e6433ef67d90270ee00b1a3cb2988/skills/brainstorming/SKILL.md",
+   "took": "say what is unclear or contradictory instead of hiding it behind confident options, and push back when the user's implied direction is more complex than needed."
+  },
+  {
+   "repo": "jsonlee12138/agent-team",
+   "path": "skills/brainstorming/SKILL.md",
+   "commit": "4418944aaff7696bfb2cec18db747ade50817966",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 JsonLee12138",
+   "sha256": "26ce75f1018d4f34855d56abb239811d676310c339efe789d35ec5b60927c161",
+   "role": "Added ideas",
+   "url": "https://github.com/jsonlee12138/agent-team/blob/4418944aaff7696bfb2cec18db747ade50817966/skills/brainstorming/SKILL.md",
+   "took": "ask where a saved document should go and allow keeping the result in chat; use a lighter path for narrow requests."
+  },
+  {
+   "repo": "yimwoo/hotl-plugin",
+   "path": "skills/brainstorming/SKILL.md",
+   "commit": "d86bf87181adcef822c091f544c0a313ddbb40a7",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 yimwoo",
+   "sha256": "e76db7491a418c833489179f89f5631dcda64cc01522531fce9c68683f0e59a1",
+   "role": "Added ideas",
+   "url": "https://github.com/yimwoo/hotl-plugin/blob/d86bf87181adcef822c091f544c0a313ddbb40a7/skills/brainstorming/SKILL.md",
+   "took": "a design states shape, not bytes: keep line-number references and long code blocks out of the design and leave them to the plan."
+  },
+  {
+   "repo": "VeryGoodOpenSource/vgv-wingspan",
+   "path": "skills/brainstorm/SKILL.md",
+   "commit": "e30d45f0399817396e2587f0229b2ea0891c4c4c",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Very Good Ventures",
+   "sha256": "56ed409f62bd419e3375bfa7ba0efb00fbea1aa8016e1bf5cd9741aeaf13ba3b",
+   "role": "Added ideas",
+   "url": "https://github.com/VeryGoodOpenSource/vgv-wingspan/blob/e30d45f0399817396e2587f0229b2ea0891c4c4c/skills/brainstorm/SKILL.md",
+   "took": "prefer the boring pattern the codebase already uses, right-size the architecture, and let the user's \"proceed\" end the interview."
+  },
+  {
+   "repo": "hatmanstack/claude-forge",
+   "path": "skills/brainstorm/SKILL.md",
+   "commit": "21d94399ec56fc68cbd34cd00fc3cec6d4c65807",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 HatmanStack",
+   "sha256": "d4b8213523941f47be96d93946e5043cc281a04de837b3b6a6a2a46ef9480a3d",
+   "role": "Added ideas",
+   "url": "https://github.com/hatmanstack/claude-forge/blob/21d94399ec56fc68cbd34cd00fc3cec6d4c65807/skills/brainstorm/SKILL.md",
+   "took": "ground each question in something found in the code, and when the answer is obvious from existing patterns state it as an assumption and ask for confirmation."
+  }
+ ],
+ "changed": [
+  "The description now says what the skill does, how effort scales, the phrases that should trigger it, and what it is not for. The upstream description was \"You MUST use this before any creative work\", which has no not-for clause and a very broad trigger.",
+  "Rewritten as one self-contained file. No companion visual-companion file, no other skills of the bundle, no plugin namespaces, no named question tool, no task-creation tool.",
+  "Replaced the Graphviz flow and the hard-gate pseudo-tag with a plain rule block and a numbered process.",
+  "Replaced \"every project gets a full design and a written spec\" with three sizes (spike, bounded, architectural). The approval gate stays for every size and only the artifact scales; this follows the variants that classify the request. The pinned upstream commit does not contain the classification, and I could not tell from the files whether the variants or upstream came first.",
+  "Added one narrow exception: a request that already states the exact change and leaves nothing open is itself the agreement. Variants disagree about whether routine work needs a separate yes; the stricter reading is the default.",
+  "\"Commit the design document\" became \"commit only if the user or the project says to\".",
+  "The spec location is the project's own convention, else a proposed docs/design path the user can change, instead of a path under the source plugin's namespace.",
+  "Unresolved items go under open questions with an owner, which resolves a conflict between sources: upstream says fix every TBD, one variant says mark uncertainty as TBD rather than guess.",
+  "Dropped numbers that no source supported (a 30-minute threshold, question quotas, line limits, minute estimates) and kept only qualitative guidance.",
+  "Added a worked example."
+ ],
+ "dropped": [
+  "The browser-based visual companion and its offering protocol (the guide file is not in the bundle). A diagram or sketch is left to whatever the host offers.",
+  "Multi-reviewer loops, persona critics dispatched to subagents, sample libraries, resume and decision-log files with metadata headers, and HOTL contracts and lint scripts: each depends on its own plugin's skills, scripts or templates.",
+  "The Java and Spring exploration checklist, project-type detection and six-section roadmap from mingchao-king/superprogramming, and its instruction to delete an experience.md file.",
+  "Hand-offs to specific commands and pipelines (/plan, /pipeline, /flywheel spec, /maestro, /optimus).",
+  "Role-based brainstorming from jsonlee12138/agent-team, because the files give no reason to think it improves the result.",
+  "The batch-all-questions-in-one-turn rule from brunob54/superpowers-orchestrator as a default. It contradicts one-question-at-a-time; a user who prefers a batch can ask for it, and the skill says so.",
+  "Writing a run-log file into the repository (hatmanstack/claude-forge) and scratch checkpoint files (j0hanz/squads)."
+ ],
+ "findings": [
+  {
+   "repo": "obra/superpowers",
+   "finding": "The description gives only a broad trigger (\"any creative work\") and no not-for clause. The skill points to skills/brainstorming/visual-companion.md, which a lone SKILL.md does not have. It uses a Graphviz block and a <HARD-GATE> pseudo-tag, tells the agent to create a task per checklist item with a task tool, refers to an elements-of-style skill by namespace, and tells the agent to commit the design document without asking."
+  },
+  {
+   "repo": "VictorStochero/fluxo-orca",
+   "finding": "Adds the spike / bounded / architectural classification and an understanding write-back to the upstream text (verified by diff). It still uses a Graphviz block and refers to \"your human partner\". Whether this text predates or follows the pinned upstream commit is unclear."
+  },
+  {
+   "repo": "huangbaixun/harness-engineering",
+   "finding": "Identical to VictorStochero/fluxo-orca by diff except the name is changed to a namespaced one (harness:brainstorming) and a line points to harness-delta.md, a file not in the bundle."
+  },
+  {
+   "repo": "gylove1994/superpowers-deepseek-v4",
+   "finding": "Depends on three other skills (resume-brainstorming, confirming-worktree-before-edit, multi-reviewer), a samples index and a template file, none of which are in the bundle. It runs git add and git commit automatically on approval and on abandonment."
+  },
+  {
+   "repo": "xenitV1/claude-code-maestro",
+   "finding": "Requires a specific question tool for every question and refers to @-mentioned skills, a /maestro command and a Ralph Wiggum mode. It sets a threshold (\"any task that takes more than 30 minutes\") with no stated basis, uses emoji headings, and tells the agent to validate libraries with npm info, which only fits one ecosystem."
+  },
+  {
+   "repo": "VeryGoodOpenSource/vgv-wingspan",
+   "finding": "Depends on a question tool, a codebase-review agent, two files under references/ and /create and /plan commands. It only offers a feature branch after asking, which is a good pattern."
+  },
+  {
+   "repo": "oprogramadorreal/optimus-claude",
+   "finding": "Reads files under a plugin-root variable (references, templates) and hands off to /optimus commands; it sets disable-model-invocation, so it never triggers on its own. It caps the spec at 200 lines with no stated basis."
+  },
+  {
+   "repo": "jsonlee12138/agent-team",
+   "finding": "Uses planning-layer vocabulary (roadmap, milestone, phase) from its own tooling and a Graphviz block. Its terminal state is to stop after delivering the document rather than hand off to planning, which differs from upstream."
+  },
+  {
+   "repo": "yimwoo/hotl-plugin",
+   "finding": "Not self-contained: it resolves shell scripts and a strategic-design template from six possible install locations (including home-directory paths of other tools) and requires YAML frontmatter that a linter script checks."
+  },
+  {
+   "repo": "nicknisi/ideation",
+   "finding": "Relies on reference files and a critic agent from its own plugin and hands off to a namespaced slash command. Its tool allow-list omits every write tool so that \"writes no files\" is enforced rather than promised."
+  },
+  {
+   "repo": "hatmanstack/claude-forge",
+   "finding": "Appends a run record to a JSON file in the repository, and if that file is malformed it is overwritten with a fresh array, which discards its contents. It also gives a 5 to 15 question target with no basis and hands off to a /pipeline command."
+  },
+  {
+   "repo": "sebastianelvis/reaper",
+   "finding": "A different job: it generates and ranks research hypotheses for a distributed-protocol verification pipeline, reads a fixed workspace of notes files, and consults reference files that are not in the bundle."
+  },
+  {
+   "repo": "mingchao-king/superprogramming",
+   "finding": "The exploration checklist is Java and Spring specific, the roadmap is saved into a plugin knowledge base outside the project, and it says to migrate an existing experience.md into the roadmap \"then delete it\" without asking. It also gives timings with no basis (\"2 minutes\", \"2 hours to debug\"). It says to mark uncertainty as TBD, which upstream tells the agent to remove."
+  },
+  {
+   "repo": "lsy041015/orchestra",
+   "finding": "Short and clear on scope, but refers to references/architecture.md and visual-companion.md, which are not in the bundle, and to a namespaced writing-plans skill. Its stance that routine document creation is not a new permission gate differs from VictorStochero/fluxo-orca, which treats even a bounded approval as a hard gate. This looks like a design choice, not a flaw."
+  },
+  {
+   "repo": "tapway/tapway-superpowers",
+   "finding": "The trigger \"even a 1% chance\" invites firing on everything. It tells the agent to git commit the output immediately without asking, and cites a \"Karpathy litmus test\" without a source."
+  },
+  {
+   "repo": "Bmwascher/parsec",
+   "finding": "Specific to one user and one project: the description names a person, paths use a Windows separator, and it reads a plugin-root rules file and dispatches an author agent."
+  },
+  {
+   "repo": "j0hanz/squads",
+   "finding": "Needs a Python scan script from its plugin root, dispatches critic subagents on a named small model, and writes scratch checkpoint files into the user's tree. It announces them and only offers to delete leftovers from earlier runs together with the next question, never unasked, which is a careful pattern."
+  },
+  {
+   "repo": "sitien173/superpowers-ccg",
+   "finding": "Begins by loading another skill (coordinating-multi-model-work) and requests a consultation defined by OpenMCP; neither is in the bundle."
+  },
+  {
+   "repo": "thepragmaticbear/bearpaws",
+   "finding": "Refers to two namespaced skills and a spec-document-reviewer-prompt.md that are not in the bundle, and uses XML-style tags and a Graphviz block. It softens upstream's commit step to \"commit only if the project allows it without asking\"."
+  },
+  {
+   "repo": "jdelauney/pulse-vibe",
+   "finding": "Written in French. A shell command (pulse-aidd) is run automatically when the skill loads, and the skill depends on that CLI, on template files and on a question tool. It writes docs/brief.md and a glossary and edits the description line in CLAUDE.md."
+  },
+  {
+   "repo": "echoVic/boss-skill",
+   "finding": "Written in Chinese. Tied to its own pipeline: it writes .boss/<feature>/design-brief.md and cites a shared tech-detection file not in the bundle. Gives a 2-minute exploration budget with no basis and uses emoji."
+  },
+  {
+   "repo": "Mullans/skills",
+   "finding": "A different job (turn an idea dump into a structured note in an ideas/ folder). It reads template.md and example.md from its own folder, which are not in the bundle."
+  },
+  {
+   "repo": "arazvan-ec/xmarks",
+   "finding": "Very short and clear, hands off to a namespaced /flywheel spec command. Nothing not already covered by the longer sources."
+  },
+  {
+   "repo": "mzored/superpowers-cc-to-codex",
+   "finding": "The brainstorming-codex file makes a call to a codex_research MCP tool a hard gate before any question can be asked, so it cannot run without that tool. The second file under tests/fixtures is a 58-byte placeholder whose description reads \"Upstream fixture\"."
+  }
+ ],
+ "examined": [
+  {
+   "repo": "jnmetacode/superpowers-zh",
+   "note": "A Chinese translation of upstream's brainstorming skill: the section list matches heading for heading, and the opening, hard gate and checklist correspond. Its visual-companion section differs from the pinned English text (it offers the companion up front rather than just in time), so it may translate an earlier revision. Nothing taken."
+  },
+  {
+   "repo": "leodorareluctant259/superpowers-zh",
+   "note": "A Chinese translation of upstream with the same headings plus an added Key Principles section. Nothing taken."
+  },
+  {
+   "repo": "mingchao-king/superprogramming",
+   "note": "The zh/ copy is a Chinese version of the same skill: its headings and tables correspond to the English file one for one. Nothing taken beyond what the English file gave."
+  },
+  {
+   "repo": "mzored/superpowers-cc-to-codex",
+   "note": "Two files read: the Codex port (upstream with a mandatory codex_research call and plugin-local template references) and a 58-byte placeholder. Nothing taken."
+  },
+  {
+   "repo": "thepragmaticbear/bearpaws",
+   "note": "Upstream recast in XML-style tags with a softer commit rule; no new ideas. The softer commit rule agrees with what the rewrite says."
+  },
+  {
+   "repo": "huangbaixun/harness-engineering",
+   "note": "Same text as VictorStochero/fluxo-orca with a renamed skill and one extra pointer; its content is covered by the fluxo-orca entry."
+  },
+  {
+   "repo": "sebastianelvis/reaper",
+   "note": "Research-hypothesis generation for a specific verification pipeline (gap-finding, problem inversion, screening against known impossibility results). A different job from design brainstorming and domain-bound. Not written as a separate skill."
+  },
+  {
+   "repo": "Mullans/skills",
+   "note": "Idea capture: sort a free-form dump into a fixed note without inventing content, and merge later input in place with an append-only decision log. A single source with companion files that are not in the bundle. Not written; the bundle's lead may want to consider it as a note-taking skill."
+  },
+  {
+   "repo": "sitien173/superpowers-ccg",
+   "note": "Eight-line workflow that depends on an OpenMCP consultation gate; its steps are all covered by the sources used."
+  },
+  {
+   "repo": "arazvan-ec/xmarks",
+   "note": "A five-step lightweight version (restate, ask the few questions that matter, sketch approaches, converge on scope, hand off). Covered by the sources used."
+  }
+ ],
+ "excluded": [
+  {
+   "repo": "Fintama/swisper-superpowers",
+   "why": "no license declared"
+  },
+  {
+   "repo": "Athyrr/aikit",
+   "why": "no license declared"
+  },
+  {
+   "repo": "lukekeith/builder",
+   "why": "no license declared"
+  },
+  {
+   "repo": "orkeren21/shipshape",
+   "why": "no license declared"
+  },
+  {
+   "repo": "skymanbp/sci-paper",
+   "why": "no license declared"
+  },
+  {
+   "repo": "Navdeepgambhir9023/nav",
+   "why": "no license declared"
+  }
+ ],
+ "refactored": "2026-10-20"
+}

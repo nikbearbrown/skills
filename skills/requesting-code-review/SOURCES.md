@@ -27,6 +27,7 @@ Written by Nik Bear Brown with Claude, refactored from the sources below. Each s
 - Upstream's reviewer template lived in a separate file (code-reviewer.md). Its content is replaced by a short brief and a list of what a good review contains, written inline, so the skill stands alone. The template file itself was not read.
 - Added a severity table with what to do at each level.
 - Removed the "superpowers" paths and namespaces from the example.
+- Added a pointer to performing-code-review for a high-stakes change that warrants more than one independent review (2026-10-28).
 
 ## What was dropped
 
@@ -55,7 +56,7 @@ Permissively licensed, read, and left out of the rewrite.
 
 ## Excluded by license
 
-These carry no declared license (or a copyleft one), so under the repository policy nothing was taken from them.
+These carry no declared license, a copyleft one, or a license the audit could not determine, so under the repository policy nothing was taken from them.
 
 - Athyrr/aikit: no license declared
 - Fintama/swisper-superpowers: no license declared

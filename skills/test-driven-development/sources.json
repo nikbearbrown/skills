@@ -64,7 +64,8 @@
   "\"Delete the code written first\" became \"set it aside; delete only what you wrote this session; never delete the user's own work\". One source (lsy041015/orchestra) flags that the literal rule destroys real work.",
   "Replaced the Graphviz diagram with the numbered cycle, and the pseudo-tags around examples with plain Good and Bad labels, so it reads the same in any host.",
   "Added the revert check, the when-a-failing-test-is-the-wrong-tool section, and \"report pre-existing failures by name\" (the last from the VictorStochero/fluxo-orca fork of upstream).",
-  "Replaced \"your human partner\" with \"the user\"."
+  "Replaced \"your human partner\" with \"the user\".",
+  "Added a pointer to verification-before-completion from the completion checklist (2026-10-28)."
  ],
  "dropped": [
   "The Rails and RSpec specifics and the example-file references from thoughtbot/rails-consultant.",

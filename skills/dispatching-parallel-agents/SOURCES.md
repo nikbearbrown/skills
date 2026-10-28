@@ -54,7 +54,7 @@ Permissively licensed, read, and left out of the rewrite.
 
 ## Excluded by license
 
-These carry no declared license (or a copyleft one), so under the repository policy nothing was taken from them.
+These carry no declared license, a copyleft one, or a license the audit could not determine, so under the repository policy nothing was taken from them.
 
 - Athyrr/aikit: no license declared
 - Fintama/swisper-superpowers: no license declared

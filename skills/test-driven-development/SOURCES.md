@@ -30,6 +30,7 @@ Written by Nik Bear Brown with Claude, refactored from the sources below. Each s
 - Replaced the Graphviz diagram with the numbered cycle, and the pseudo-tags around examples with plain Good and Bad labels, so it reads the same in any host.
 - Added the revert check, the when-a-failing-test-is-the-wrong-tool section, and "report pre-existing failures by name" (the last from the VictorStochero/fluxo-orca fork of upstream).
 - Replaced "your human partner" with "the user".
+- Added a pointer to verification-before-completion from the completion checklist (2026-10-28).
 
 ## What was dropped
 
@@ -63,7 +64,7 @@ Permissively licensed, read, and left out of the rewrite.
 
 ## Excluded by license
 
-These carry no declared license (or a copyleft one), so under the repository policy nothing was taken from them.
+These carry no declared license, a copyleft one, or a license the audit could not determine, so under the repository policy nothing was taken from them.
 
 - Athyrr/aikit: no license declared
 - Fintama/swisper-superpowers: no license declared

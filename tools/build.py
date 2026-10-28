@@ -7,6 +7,7 @@ no Markdown link in SKILL.md points at a file that is not in the skill folder; n
 import json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PERMISSIVE = {'MIT', 'Apache-2.0', 'BSD-2-Clause', 'BSD-3-Clause', 'ISC', '0BSD', 'Unlicense'}
+CHECK = '--check' in sys.argv
 errors, index, notice = [], [], {}
 for slug in sorted(os.listdir(os.path.join(ROOT, 'skills'))):
     d = os.path.join(ROOT, 'skills', slug)
@@ -44,6 +45,8 @@ for slug in sorted(os.listdir(os.path.join(ROOT, 'skills'))):
                   'refactored': src.get('refactored')})
 if errors:
     print('\n'.join(errors)); sys.exit(1)
+if CHECK:
+    print(f'{len(index)} skills OK (check only, nothing written)'); sys.exit(0)
 json.dump(index, open(os.path.join(ROOT, 'index.json'), 'w'), indent=1, ensure_ascii=False)
 lines = ['# Notice', '', 'The skills in this repository are rewrites. Each was refactored from the third-party skills listed below, all under permissive licenses, and each skill\'s `SOURCES.md` says exactly what was taken from which source. The notices below are reproduced as the licenses require.', '']
 for repo, v in sorted(notice.items()):

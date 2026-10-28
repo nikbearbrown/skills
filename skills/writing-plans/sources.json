@@ -1,0 +1,146 @@
+{
+ "slug": "writing-plans",
+ "summary": "It keeps the structure of the version most others copy (obra/superpowers) and takes from the variants a different view on how much code a plan should hold, a review-focus step, and a proportion check. The sources disagree on code in plans, and nothing in the files measures which is better; the rewrite says so.",
+ "derivedFrom": [
+  {
+   "repo": "obra/superpowers",
+   "path": "skills/writing-plans/SKILL.md",
+   "commit": "44c9b2d6e889982ac18c27d05a19fefe335194e1",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Jesse Vincent",
+   "sha256": "72190c88b2b5a67a96b91d66aa72b9161913e10e8769da3f28a226f4cc7b99d0",
+   "role": "Primary basis",
+   "url": "https://github.com/obra/superpowers/blob/44c9b2d6e889982ac18c27d05a19fefe335194e1/skills/writing-plans/SKILL.md",
+   "took": "write for an implementer with no context; map the files before the tasks; scope check (one plan per independent subsystem); task right-sizing (smallest unit with its own test cycle, fold scaffolding into the task that needs it); the plan header with goal, architecture, technologies and global constraints copied from the spec; per-task Files and Consumes/Produces blocks; the list of placeholder patterns that count as plan failures; the self-review (coverage, placeholders, type consistency); the execution hand-off."
+  },
+  {
+   "repo": "VictorStochero/fluxo-orca",
+   "path": "skills/writing-plans/SKILL.md",
+   "commit": "5d75005e3bf1c104b0124f0e218f0ccb8ecaf70b",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 Victor Stochero",
+   "sha256": "d858d2f075ff6849c6c1e366fea941b9f9ce1c3b3f0af32903982074fe84f2aa",
+   "role": "Structure and wording",
+   "url": "https://github.com/VictorStochero/fluxo-orca/blob/5d75005e3bf1c104b0124f0e218f0ccb8ecaf70b/skills/writing-plans/SKILL.md",
+   "took": "a step is done when the implementer can write exactly one reasonable thing from it (unambiguous, not complete); what each kind of step contains (test name and assertions, signature and pinned values, command and passing output); the Review Focus section for inputs the spec implies but no test covers; the proportion check; the spec path in the header; \"one action with a checkable result\" in place of a time per step."
+  },
+  {
+   "repo": "lsy041015/orchestra",
+   "path": "skills/writing-plans/SKILL.md",
+   "commit": "d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Jesse Vincent",
+   "sha256": "c278121724c20e12af8e6952d99edc4505d9675ca1cdc339c918adfb1ca7b1fd",
+   "role": "Added ideas",
+   "url": "https://github.com/lsy041015/orchestra/blob/d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5/skills/writing-plans/SKILL.md",
+   "took": "the same decisions-not-code principle stated independently; skip a ceremonial plan for an obvious small change; check repository instructions, branch and the user's uncommitted changes before planning; state non-goals; keep the plan current as the recovery record when execution changes it."
+  },
+  {
+   "repo": "gylove1994/superpowers-deepseek-v4",
+   "path": "skills/writing-plans/SKILL.md",
+   "commit": "ccdc4eb230ff00a0759bc7ef6bd9ef484c40db7c",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Jesse Vincent",
+   "sha256": "48d5b642b6fbe8fe658e23ea04cf02d59989bce796759325c66d11b23ceed366",
+   "role": "Added ideas",
+   "url": "https://github.com/gylove1994/superpowers-deepseek-v4/blob/ccdc4eb230ff00a0759bc7ef6bd9ef484c40db7c/skills/writing-plans/SKILL.md",
+   "took": "acceptance criteria on every task written as Given/When/Then scenarios, kept separate from the process steps."
+  },
+  {
+   "repo": "mingchao-king/superprogramming",
+   "path": "skills/writing-plans/SKILL.md",
+   "commit": "5dff17fcb476b85ca8102c3ab7dc92a22d0b771e",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2026 MingChao",
+   "sha256": "04604416d4bf35cbb84a1ac178836b18943ec895bb0ed814e07ab4cd8ac8eed0",
+   "role": "Added ideas",
+   "url": "https://github.com/mingchao-king/superprogramming/blob/5dff17fcb476b85ca8102c3ab7dc92a22d0b771e/skills/writing-plans/SKILL.md",
+   "took": "search the codebase for existing code before planning a new unit, so the plan reuses or extends instead of duplicating, and never schedule testing as a separate final phase. Its Java-specific grep checklist, roadmap file and per-step RED/GREEN/REFACTOR commit messages were left out."
+  },
+  {
+   "repo": "thepragmaticbear/bearpaws",
+   "path": "skills/writing-plans/SKILL.md",
+   "commit": "9141dd043814d5e5c292d5d9c619adbdffdc4a05",
+   "license": "MIT",
+   "copyright": "Copyright (c) 2025 Jesse Vincent",
+   "sha256": "37ee7d8cd5537def3734e3600a90b093d8ce438adcbfbad4c30d101aa3360be5",
+   "role": "Added ideas",
+   "url": "https://github.com/thepragmaticbear/bearpaws/blob/9141dd043814d5e5c292d5d9c619adbdffdc4a05/skills/writing-plans/SKILL.md",
+   "took": "when the host has its own plan-approval step, that approval is the go-ahead and the user is not asked again."
+  }
+ ],
+ "changed": [
+  "The description now says what the skill produces, lists the phrases that should trigger it, and says when to skip it and what it is not for. The upstream description was only \"Use when you have a spec or requirements for a multi-step task, before touching code\".",
+  "Rewritten as one self-contained file: no namespaced sub-skill requirements in the header, no companion reviewer prompt, no named execution skills of the source plugins.",
+  "Replaced \"include the complete code in every step\" with the standard that a step lets the implementer write exactly one reasonable thing. This follows fluxo-orca and orchestra, which hold that a plan longer than its code has written the code. Upstream holds the opposite. Neither side gives evidence, so the file states it as a choice and tells the planner when to add full bodies.",
+  "Dropped the 2 to 5 minute figure per step; kept \"one action with a checkable result\".",
+  "Commit steps are included only when the user's workflow commits per task, rather than \"frequent commits\" as a default, and the plan itself is not committed unless asked.",
+  "Removed the announce-at-start line and the hard-coded plan path under a plugin namespace; the default location is a generic docs/plans path the user can change.",
+  "Added a safety check to the self-review: no step deletes, resets, force-pushes, deploys or overwrites the user's uncommitted work unless the user asked for it."
+ ],
+ "dropped": [
+  "The Codex drafting tool, the multi-reviewer loop, sample plan libraries, plan-progress files, worktree-consent steps and resume skills (each depends on a plugin's own skills, tools or files).",
+  "OpenMCP phases, task-guide inputs, handover files and job registration from sitien173/superpowers-ccg.",
+  "The Java and Spring anti-duplication grep list, the roadmap section index and the L2/L3 reuse annotation from mingchao-king/superprogramming.",
+  "Execution-method recommendations tied to named workers, models and presets (orchestra, fluxo-orca)."
+ ],
+ "findings": [
+  {
+   "repo": "obra/superpowers",
+   "finding": "The description gives only a trigger. The header it prescribes requires a namespaced sub-skill (a skill that a lone copy lacks), and the hand-off names two namespaced execution skills. It tells the agent to give every step 2 to 5 minutes of work, with no stated basis, and to put complete code in every step, which can turn the plan into a copy of the program. The Context line expects a worktree skill."
+  },
+  {
+   "repo": "VictorStochero/fluxo-orca",
+   "finding": "Rewrites upstream to ask for decisions rather than code and adds a Review Focus section and a proportion check, but depends on a Portuguese-named delegacao skill and on escritor and revisor worker roles that are not in the bundle. Whether its approach gives better results is unclear; the file offers no measurement."
+  },
+  {
+   "repo": "lsy041015/orchestra",
+   "finding": "Compressed into dense paragraphs. It sets a convention for Korean task titles, ties execution to named worker presets and models, and refers to a review-package script and namespaced skills, none of which are in the bundle."
+  },
+  {
+   "repo": "gylove1994/superpowers-deepseek-v4",
+   "finding": "Heavily dependent on companion skills (resume-planning, confirming-worktree-before-edit, multi-reviewer) and a samples index and progress-file template. It commits the plan and a progress file with git on approval or abandonment."
+  },
+  {
+   "repo": "mingchao-king/superprogramming",
+   "finding": "Java and Spring specific, requires a plugin knowledge-base file to exist, and mandates a three-commit RED/GREEN/REFACTOR cycle per function. It contains timings with no basis (\"5 min\", \"20 min\", \"2 min\") and a numeric rule of thumb (80 percent field overlap) with no stated source."
+  },
+  {
+   "repo": "thepragmaticbear/bearpaws",
+   "finding": "Upstream recast in XML-style tags, with namespaced execution skills and a reviewer-prompt file that is not in the bundle. Its native-plan-mode gate is the one new idea."
+  },
+  {
+   "repo": "sitien173/superpowers-ccg",
+   "finding": "Requires loading another skill first (coordinating-multi-model-work), imposes a plan folder layout with a .handover.md file, and assumes OpenMCP jobs. It cannot be used without that tooling."
+  },
+  {
+   "repo": "mzored/superpowers-cc-to-codex",
+   "finding": "The writing-plans-codex file makes a call to a codex_plan MCP tool mandatory, so the agent may not write the plan itself. The second file under tests/fixtures is a 58-byte placeholder whose description reads \"Upstream fixture\"."
+  }
+ ],
+ "examined": [
+  {
+   "repo": "jnmetacode/superpowers-zh",
+   "note": "A Chinese translation of upstream's writing-plans skill: the headings, header block, task template and placeholder list correspond. It has no Global Constraints or Consumes/Produces blocks, so it appears to translate an earlier revision than the pinned English text. Nothing taken."
+  },
+  {
+   "repo": "mingchao-king/superprogramming",
+   "note": "The zh/ copy is a Chinese version of the same skill: its headings correspond to the English file one for one. Nothing taken beyond the English file."
+  },
+  {
+   "repo": "mzored/superpowers-cc-to-codex",
+   "note": "Two files read: the Codex-drafter port (upstream's self-review and placeholder list with a mandatory codex_plan call) and a 58-byte placeholder. Nothing taken."
+  },
+  {
+   "repo": "sitien173/superpowers-ccg",
+   "note": "Phase-based plan template (goal, files, tasks, acceptance criteria, reviewer checklist, verification commands, one commit message) tied to OpenMCP. The per-phase acceptance and verification content is covered by the task format already taken from upstream."
+  }
+ ],
+ "excluded": [
+  {
+   "repo": "orkeren21/shipshape",
+   "why": "no license declared"
+  }
+ ],
+ "refactored": "2026-10-20"
+}

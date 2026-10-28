@@ -1,5 +1,186 @@
 [
  {
+  "slug": "brainstorming",
+  "name": "brainstorming",
+  "description": "Turn an idea into a design the user has agreed to before any code is written - read the project, ask one question at a time, compare two or three approaches, present the design in sections, try to break it, and record it for sign-off. Effort scales - a spike gets a question and a probe, a bounded change gets a short design in chat, a new subsystem gets a written spec. Use before building a feature, component, behavior change or architecture change that still has open design decisions, or when the user says \"brainstorm\", \"let's design this\", \"how should we approach\", \"before we code\", \"spec this out\" or \"should I build this\". Not for diagnosing a bug, a change the user already specified exactly, free-form idea generation, or breaking an approved design into tasks (use writing-plans).",
+  "license": "MIT",
+  "words": 1691,
+  "sources": [
+   {
+    "repo": "obra/superpowers",
+    "path": "skills/brainstorming/SKILL.md",
+    "commit": "44c9b2d6e889982ac18c27d05a19fefe335194e1",
+    "license": "MIT",
+    "url": "https://github.com/obra/superpowers/blob/44c9b2d6e889982ac18c27d05a19fefe335194e1/skills/brainstorming/SKILL.md"
+   },
+   {
+    "repo": "VictorStochero/fluxo-orca",
+    "path": "skills/brainstorming/SKILL.md",
+    "commit": "5d75005e3bf1c104b0124f0e218f0ccb8ecaf70b",
+    "license": "MIT",
+    "url": "https://github.com/VictorStochero/fluxo-orca/blob/5d75005e3bf1c104b0124f0e218f0ccb8ecaf70b/skills/brainstorming/SKILL.md"
+   },
+   {
+    "repo": "lsy041015/orchestra",
+    "path": "skills/brainstorming/SKILL.md",
+    "commit": "d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5",
+    "license": "MIT",
+    "url": "https://github.com/lsy041015/orchestra/blob/d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5/skills/brainstorming/SKILL.md"
+   },
+   {
+    "repo": "Bmwascher/parsec",
+    "path": "skills/brainstorm/SKILL.md",
+    "commit": "888690fab99c7ed5ee01ffd6c2ab43ea7fd16c06",
+    "license": "MIT",
+    "url": "https://github.com/Bmwascher/parsec/blob/888690fab99c7ed5ee01ffd6c2ab43ea7fd16c06/skills/brainstorm/SKILL.md"
+   },
+   {
+    "repo": "brunob54/superpowers-orchestrator",
+    "path": "skills/brainstorming/SKILL.md",
+    "commit": "90017a876a4d044934c9adcc7844a8cf1e34044d",
+    "license": "MIT",
+    "url": "https://github.com/brunob54/superpowers-orchestrator/blob/90017a876a4d044934c9adcc7844a8cf1e34044d/skills/brainstorming/SKILL.md"
+   },
+   {
+    "repo": "xenitV1/claude-code-maestro",
+    "path": "skills/brainstorming/SKILL.md",
+    "commit": "924315bc623ae2553a8309cfd595273f27d08d3e",
+    "license": "MIT",
+    "url": "https://github.com/xenitV1/claude-code-maestro/blob/924315bc623ae2553a8309cfd595273f27d08d3e/skills/brainstorming/SKILL.md"
+   },
+   {
+    "repo": "j0hanz/squads",
+    "path": "skills/brainstorm/SKILL.md",
+    "commit": "0b5cda6025f8083aac01b5e0215378d35e9044d5",
+    "license": "MIT",
+    "url": "https://github.com/j0hanz/squads/blob/0b5cda6025f8083aac01b5e0215378d35e9044d5/skills/brainstorm/SKILL.md"
+   },
+   {
+    "repo": "gylove1994/superpowers-deepseek-v4",
+    "path": "skills/brainstorming/SKILL.md",
+    "commit": "ccdc4eb230ff00a0759bc7ef6bd9ef484c40db7c",
+    "license": "MIT",
+    "url": "https://github.com/gylove1994/superpowers-deepseek-v4/blob/ccdc4eb230ff00a0759bc7ef6bd9ef484c40db7c/skills/brainstorming/SKILL.md"
+   },
+   {
+    "repo": "oprogramadorreal/optimus-claude",
+    "path": "skills/brainstorm/SKILL.md",
+    "commit": "9c53dac8256455140cfeb6938bd9d3786f940c32",
+    "license": "MIT",
+    "url": "https://github.com/oprogramadorreal/optimus-claude/blob/9c53dac8256455140cfeb6938bd9d3786f940c32/skills/brainstorm/SKILL.md"
+   },
+   {
+    "repo": "mingchao-king/superprogramming",
+    "path": "skills/brainstorming/SKILL.md",
+    "commit": "5dff17fcb476b85ca8102c3ab7dc92a22d0b771e",
+    "license": "MIT",
+    "url": "https://github.com/mingchao-king/superprogramming/blob/5dff17fcb476b85ca8102c3ab7dc92a22d0b771e/skills/brainstorming/SKILL.md"
+   },
+   {
+    "repo": "echoVic/boss-skill",
+    "path": "skill/skills/brainstorming/SKILL.md",
+    "commit": "d7ebc91e335dc2e4120fb2ae5b3b5f02f0482bcd",
+    "license": "MIT",
+    "url": "https://github.com/echoVic/boss-skill/blob/d7ebc91e335dc2e4120fb2ae5b3b5f02f0482bcd/skill/skills/brainstorming/SKILL.md"
+   },
+   {
+    "repo": "jdelauney/pulse-vibe",
+    "path": "skills/brainstorm/SKILL.md",
+    "commit": "15d9c048347ac5dd3f315de97d28ff1d26ec2cd7",
+    "license": "MIT",
+    "url": "https://github.com/jdelauney/pulse-vibe/blob/15d9c048347ac5dd3f315de97d28ff1d26ec2cd7/skills/brainstorm/SKILL.md"
+   },
+   {
+    "repo": "nicknisi/ideation",
+    "path": "skills/brainstorm/SKILL.md",
+    "commit": "31ab2ce4bf05679e501eb9f8c5cab8844a4642af",
+    "license": "MIT",
+    "url": "https://github.com/nicknisi/ideation/blob/31ab2ce4bf05679e501eb9f8c5cab8844a4642af/skills/brainstorm/SKILL.md"
+   },
+   {
+    "repo": "tapway/tapway-superpowers",
+    "path": "skills/brainstorming/SKILL.md",
+    "commit": "775a7b0ebe5e6433ef67d90270ee00b1a3cb2988",
+    "license": "MIT",
+    "url": "https://github.com/tapway/tapway-superpowers/blob/775a7b0ebe5e6433ef67d90270ee00b1a3cb2988/skills/brainstorming/SKILL.md"
+   },
+   {
+    "repo": "jsonlee12138/agent-team",
+    "path": "skills/brainstorming/SKILL.md",
+    "commit": "4418944aaff7696bfb2cec18db747ade50817966",
+    "license": "MIT",
+    "url": "https://github.com/jsonlee12138/agent-team/blob/4418944aaff7696bfb2cec18db747ade50817966/skills/brainstorming/SKILL.md"
+   },
+   {
+    "repo": "yimwoo/hotl-plugin",
+    "path": "skills/brainstorming/SKILL.md",
+    "commit": "d86bf87181adcef822c091f544c0a313ddbb40a7",
+    "license": "MIT",
+    "url": "https://github.com/yimwoo/hotl-plugin/blob/d86bf87181adcef822c091f544c0a313ddbb40a7/skills/brainstorming/SKILL.md"
+   },
+   {
+    "repo": "VeryGoodOpenSource/vgv-wingspan",
+    "path": "skills/brainstorm/SKILL.md",
+    "commit": "e30d45f0399817396e2587f0229b2ea0891c4c4c",
+    "license": "MIT",
+    "url": "https://github.com/VeryGoodOpenSource/vgv-wingspan/blob/e30d45f0399817396e2587f0229b2ea0891c4c4c/skills/brainstorm/SKILL.md"
+   },
+   {
+    "repo": "hatmanstack/claude-forge",
+    "path": "skills/brainstorm/SKILL.md",
+    "commit": "21d94399ec56fc68cbd34cd00fc3cec6d4c65807",
+    "license": "MIT",
+    "url": "https://github.com/hatmanstack/claude-forge/blob/21d94399ec56fc68cbd34cd00fc3cec6d4c65807/skills/brainstorm/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "codebase-design",
+  "name": "codebase-design",
+  "description": "Design deep modules - a lot of behaviour behind a small interface, placed at a clean seam and tested through that interface. Gives a precise shared vocabulary (module, interface, depth, seam, adapter, leverage, locality), the deletion test, rules for when a seam is real, testability patterns, how to deepen a cluster of shallow modules given what it depends on, and how to compare several different interfaces before choosing. Use when designing or reshaping a module's interface, deciding where a seam or boundary goes, making code easier to test or navigate, or when the user says \"deep module\", \"shallow wrapper\", \"pass-through layer\", \"where should this boundary go\" or \"design it twice\". Not for hunting refactor targets across a whole codebase (see improve-codebase-architecture), reviewing a diff, or choosing infrastructure.",
+  "license": "MIT",
+  "words": 1242,
+  "sources": [
+   {
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/codebase-design/SKILL.md",
+    "commit": "84fdeffd12f2ee307994d1eb6feb48173b6e0502",
+    "license": "MIT",
+    "url": "https://github.com/mattpocock/skills/blob/84fdeffd12f2ee307994d1eb6feb48173b6e0502/skills/engineering/codebase-design/SKILL.md"
+   },
+   {
+    "repo": "dougborg/harness-kit",
+    "path": "claude-skills/codebase-design/SKILL.md",
+    "commit": "58d9239805b2c2c290c55a180cd3f539c928d802",
+    "license": "Apache-2.0",
+    "url": "https://github.com/dougborg/harness-kit/blob/58d9239805b2c2c290c55a180cd3f539c928d802/claude-skills/codebase-design/SKILL.md"
+   },
+   {
+    "repo": "mascah/skills",
+    "path": "skills/codebase-design/SKILL.md",
+    "commit": "3490744bd9065a67fbff94a731c7386dfd5057a2",
+    "license": "MIT",
+    "url": "https://github.com/mascah/skills/blob/3490744bd9065a67fbff94a731c7386dfd5057a2/skills/codebase-design/SKILL.md"
+   },
+   {
+    "repo": "xu91102/claude-everything-Workflow",
+    "path": "skills/codebase-design/SKILL.md",
+    "commit": "f1709d1bbbef306b6b73e4f0e9e1b40498015c6d",
+    "license": "MIT",
+    "url": "https://github.com/xu91102/claude-everything-Workflow/blob/f1709d1bbbef306b6b73e4f0e9e1b40498015c6d/skills/codebase-design/SKILL.md"
+   },
+   {
+    "repo": "rengwu/wayfinder-maps",
+    "path": "skills/.optional/codebase-design/SKILL.md",
+    "commit": "94a3be97d937db06574c15515ad8c0cd23854ffd",
+    "license": "MIT",
+    "url": "https://github.com/rengwu/wayfinder-maps/blob/94a3be97d937db06574c15515ad8c0cd23854ffd/skills/.optional/codebase-design/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
   "slug": "dispatching-parallel-agents",
   "name": "dispatching-parallel-agents",
   "description": "Split two or more truly independent problems across parallel agents or workers, one focused brief each, then integrate and verify the combined result. Use when several failures, files or subsystems have separate causes and no shared state, and the user wants them worked concurrently. Not for related failures, exploration, diagnosis of one unknown problem, or tasks that edit the same files.",
@@ -26,6 +207,663 @@
     "commit": "d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5",
     "license": "MIT",
     "url": "https://github.com/lsy041015/orchestra/blob/d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5/skills/dispatching-parallel-agents/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "domain-model-design",
+  "name": "domain-model-design",
+  "description": "Design the entities, relationships and rules of a system so the model itself forbids invalid states - name things in the domain's own words, state each entity's invariant, decide what owns what, separate entities from value objects, draw aggregate boundaries around what must change together, and make forbidden states unrepresentable or flag them as runtime-guarded. Use before writing a schema, migrations, ORM models or core types, and when the user says \"design the schema\", \"model this domain\", \"what entities do we need\", \"entity or value object\", \"where does the aggregate boundary go\" or \"make illegal states unrepresentable\". Not for choosing a database engine or deployment architecture, not for naming terms and writing a glossary (see domain-modeling), and not for thin CRUD with only field-level validation.",
+  "license": "MIT",
+  "words": 1419,
+  "sources": [
+   {
+    "repo": "xd4o/praxis",
+    "path": "skills/domain-modeling/SKILL.md",
+    "commit": "6abe4614e98cb9d0cc89086a0e5decd7c5633bf8",
+    "license": "MIT",
+    "url": "https://github.com/xd4o/praxis/blob/6abe4614e98cb9d0cc89086a0e5decd7c5633bf8/skills/domain-modeling/SKILL.md"
+   },
+   {
+    "repo": "elct9620/ai-coding-skills",
+    "path": "skills/domain-modeling/SKILL.md",
+    "commit": "ca5d6fbfe86065b5e6407028acfb65b080bfea56",
+    "license": "Apache-2.0",
+    "url": "https://github.com/elct9620/ai-coding-skills/blob/ca5d6fbfe86065b5e6407028acfb65b080bfea56/skills/domain-modeling/SKILL.md"
+   },
+   {
+    "repo": "xu91102/claude-everything-Workflow",
+    "path": "skills/domain-modeling/SKILL.md",
+    "commit": "f1709d1bbbef306b6b73e4f0e9e1b40498015c6d",
+    "license": "MIT",
+    "url": "https://github.com/xu91102/claude-everything-Workflow/blob/f1709d1bbbef306b6b73e4f0e9e1b40498015c6d/skills/domain-modeling/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "domain-modeling",
+  "name": "domain-modeling",
+  "description": "Build and sharpen a project's shared domain language while a design is being made - challenge vague or overloaded terms, break them with edge-case scenarios, check them against the code, and write resolved terms into a glossary and hard-to-reverse decisions into ADRs as they settle. Use when the user is pinning down terminology or a \"ubiquitous language\", asks \"what should we call this\", says two words mean the same thing or one word means two things, or wants a glossary, CONTEXT or GLOSSARY file, or an ADR written or updated. Not for designing entities, schemas or aggregates (see domain-model-design), not for merely reading an existing glossary, and not for documenting how code works.",
+  "license": "MIT",
+  "words": 1299,
+  "sources": [
+   {
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/domain-modeling/SKILL.md",
+    "commit": "84fdeffd12f2ee307994d1eb6feb48173b6e0502",
+    "license": "MIT",
+    "url": "https://github.com/mattpocock/skills/blob/84fdeffd12f2ee307994d1eb6feb48173b6e0502/skills/engineering/domain-modeling/SKILL.md"
+   },
+   {
+    "repo": "helderberto/agent-skills",
+    "path": "skills/domain-modeling/SKILL.md",
+    "commit": "9da6f631c6375f9ebc7ee14ffeee4598dc7e446c",
+    "license": "MIT",
+    "url": "https://github.com/helderberto/agent-skills/blob/9da6f631c6375f9ebc7ee14ffeee4598dc7e446c/skills/domain-modeling/SKILL.md"
+   },
+   {
+    "repo": "dougborg/harness-kit",
+    "path": "claude-skills/domain-modeling/SKILL.md",
+    "commit": "58d9239805b2c2c290c55a180cd3f539c928d802",
+    "license": "Apache-2.0",
+    "url": "https://github.com/dougborg/harness-kit/blob/58d9239805b2c2c290c55a180cd3f539c928d802/claude-skills/domain-modeling/SKILL.md"
+   },
+   {
+    "repo": "CapitalCantrip/quality-gates",
+    "path": ".claude/skills/domain-modeling/SKILL.md",
+    "commit": "e4971ea4e5029234851c0c07ed5d018e46063bac",
+    "license": "MIT",
+    "url": "https://github.com/CapitalCantrip/quality-gates/blob/e4971ea4e5029234851c0c07ed5d018e46063bac/.claude/skills/domain-modeling/SKILL.md"
+   },
+   {
+    "repo": "mascah/skills",
+    "path": "skills/domain-modeling/SKILL.md",
+    "commit": "3490744bd9065a67fbff94a731c7386dfd5057a2",
+    "license": "MIT",
+    "url": "https://github.com/mascah/skills/blob/3490744bd9065a67fbff94a731c7386dfd5057a2/skills/domain-modeling/SKILL.md"
+   },
+   {
+    "repo": "xu91102/claude-everything-Workflow",
+    "path": "skills/domain-modeling/SKILL.md",
+    "commit": "f1709d1bbbef306b6b73e4f0e9e1b40498015c6d",
+    "license": "MIT",
+    "url": "https://github.com/xu91102/claude-everything-Workflow/blob/f1709d1bbbef306b6b73e4f0e9e1b40498015c6d/skills/domain-modeling/SKILL.md"
+   },
+   {
+    "repo": "marinvch/Cortex",
+    "path": "skills/domain-modeling/SKILL.md",
+    "commit": "7287e5f9c4b569641a8950ecf3056864d58fdfd5",
+    "license": "MIT",
+    "url": "https://github.com/marinvch/Cortex/blob/7287e5f9c4b569641a8950ecf3056864d58fdfd5/skills/domain-modeling/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "executing-plans",
+  "name": "executing-plans",
+  "description": "Carry out a written implementation plan in the current session - question the plan before touching anything, work through the tasks in order, check each one against real command output, stop and ask when blocked or when the plan itself is wrong, and finish with a report of what was done and where it deviated. Use when the user hands over a plan or says \"execute the plan\", \"implement this plan\", \"follow the plan\" or \"start building from the plan\", or when a half-finished plan needs resuming. Not for writing or revising the plan (use writing-plans), for design questions (use brainstorming), or for work that has no plan.",
+  "license": "MIT",
+  "words": 929,
+  "sources": [
+   {
+    "repo": "obra/superpowers",
+    "path": "skills/executing-plans/SKILL.md",
+    "commit": "44c9b2d6e889982ac18c27d05a19fefe335194e1",
+    "license": "MIT",
+    "url": "https://github.com/obra/superpowers/blob/44c9b2d6e889982ac18c27d05a19fefe335194e1/skills/executing-plans/SKILL.md"
+   },
+   {
+    "repo": "lsy041015/orchestra",
+    "path": "skills/executing-plans/SKILL.md",
+    "commit": "d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5",
+    "license": "MIT",
+    "url": "https://github.com/lsy041015/orchestra/blob/d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5/skills/executing-plans/SKILL.md"
+   },
+   {
+    "repo": "yimwoo/hotl-plugin",
+    "path": "skills/executing-plans/SKILL.md",
+    "commit": "d86bf87181adcef822c091f544c0a313ddbb40a7",
+    "license": "MIT",
+    "url": "https://github.com/yimwoo/hotl-plugin/blob/d86bf87181adcef822c091f544c0a313ddbb40a7/skills/executing-plans/SKILL.md"
+   },
+   {
+    "repo": "brunob54/superpowers-orchestrator",
+    "path": "skills/executing-plans/SKILL.md",
+    "commit": "90017a876a4d044934c9adcc7844a8cf1e34044d",
+    "license": "MIT",
+    "url": "https://github.com/brunob54/superpowers-orchestrator/blob/90017a876a4d044934c9adcc7844a8cf1e34044d/skills/executing-plans/SKILL.md"
+   },
+   {
+    "repo": "jnmetacode/superpowers-zh",
+    "path": "skills/executing-plans/SKILL.md",
+    "commit": "441d024cd648426ac432d805190c48df1876bb10",
+    "license": "MIT",
+    "url": "https://github.com/jnmetacode/superpowers-zh/blob/441d024cd648426ac432d805190c48df1876bb10/skills/executing-plans/SKILL.md"
+   },
+   {
+    "repo": "sitien173/superpowers-ccg",
+    "path": "skills/executing-plans/SKILL.md",
+    "commit": "0d4e1d63ff6351a26d0990e21f4ad640af16d9fd",
+    "license": "MIT",
+    "url": "https://github.com/sitien173/superpowers-ccg/blob/0d4e1d63ff6351a26d0990e21f4ad640af16d9fd/skills/executing-plans/SKILL.md"
+   },
+   {
+    "repo": "thepragmaticbear/bearpaws",
+    "path": "skills/executing-plans/SKILL.md",
+    "commit": "9141dd043814d5e5c292d5d9c619adbdffdc4a05",
+    "license": "MIT",
+    "url": "https://github.com/thepragmaticbear/bearpaws/blob/9141dd043814d5e5c292d5d9c619adbdffdc4a05/skills/executing-plans/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "finishing-a-development-branch",
+  "name": "finishing-a-development-branch",
+  "description": "Wrap up finished work on a git branch - verify the tests, check for uncommitted changes, confirm the base branch, then present the integration choices (merge locally, push and open a pull request, keep as is) and carry out only the one the user picks. Use when implementation is done and the user asks \"what now\", \"finish this branch\", \"merge this\", \"open a PR\", \"wrap this up\" or \"clean up the worktree\". Merges, pushes, deletions and worktree removal each need the user's say-so; discarding work happens only on an explicit request. Not for starting isolated work (see using-git-worktrees), resolving conflicts, or reviewing code.",
+  "license": "MIT",
+  "words": 1524,
+  "sources": [
+   {
+    "repo": "obra/superpowers",
+    "path": "skills/finishing-a-development-branch/SKILL.md",
+    "commit": "44c9b2d6e889982ac18c27d05a19fefe335194e1",
+    "license": "MIT",
+    "url": "https://github.com/obra/superpowers/blob/44c9b2d6e889982ac18c27d05a19fefe335194e1/skills/finishing-a-development-branch/SKILL.md"
+   },
+   {
+    "repo": "lsy041015/orchestra",
+    "path": "skills/finishing-a-development-branch/SKILL.md",
+    "commit": "d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5",
+    "license": "MIT",
+    "url": "https://github.com/lsy041015/orchestra/blob/d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5/skills/finishing-a-development-branch/SKILL.md"
+   },
+   {
+    "repo": "RollRollRoll/agent-toolkit",
+    "path": "skills/development/finish-branch/SKILL.md",
+    "commit": "9aa82c5141075ac0091d0c128a945af59532728b",
+    "license": "Apache-2.0",
+    "url": "https://github.com/RollRollRoll/agent-toolkit/blob/9aa82c5141075ac0091d0c128a945af59532728b/skills/development/finish-branch/SKILL.md"
+   },
+   {
+    "repo": "rizukirr/vibekit",
+    "path": "skills/finish-branch/SKILL.md",
+    "commit": "16133c64655841fe37e933c28c0c421b710e31ed",
+    "license": "MIT",
+    "url": "https://github.com/rizukirr/vibekit/blob/16133c64655841fe37e933c28c0c421b710e31ed/skills/finish-branch/SKILL.md"
+   },
+   {
+    "repo": "yimwoo/hotl-plugin",
+    "path": "skills/finishing-a-development-branch/SKILL.md",
+    "commit": "d86bf87181adcef822c091f544c0a313ddbb40a7",
+    "license": "MIT",
+    "url": "https://github.com/yimwoo/hotl-plugin/blob/d86bf87181adcef822c091f544c0a313ddbb40a7/skills/finishing-a-development-branch/SKILL.md"
+   },
+   {
+    "repo": "brunob54/superpowers-orchestrator",
+    "path": "skills/finishing-a-development-branch/SKILL.md",
+    "commit": "90017a876a4d044934c9adcc7844a8cf1e34044d",
+    "license": "MIT",
+    "url": "https://github.com/brunob54/superpowers-orchestrator/blob/90017a876a4d044934c9adcc7844a8cf1e34044d/skills/finishing-a-development-branch/SKILL.md"
+   },
+   {
+    "repo": "jason-chen-coder/dev-skills",
+    "path": "skills/dev-finish/SKILL.md",
+    "commit": "b1c5794a60c20544108c09bbfdd4c2b5a3827cff",
+    "license": "MIT",
+    "url": "https://github.com/jason-chen-coder/dev-skills/blob/b1c5794a60c20544108c09bbfdd4c2b5a3827cff/skills/dev-finish/SKILL.md"
+   },
+   {
+    "repo": "toruai/toru-claude-agents",
+    "path": "skills/dev-finish/SKILL.md",
+    "commit": "884d919540decc4c9ebf5ab4922688b5bb3dec6c",
+    "license": "MIT",
+    "url": "https://github.com/toruai/toru-claude-agents/blob/884d919540decc4c9ebf5ab4922688b5bb3dec6c/skills/dev-finish/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "grilling",
+  "name": "grilling",
+  "description": "Interview the user relentlessly about a plan, design, decision or idea until every branch of the decision tree is resolved and nothing is silently assumed, before anything is built. Each decision is put to the user with a recommended answer; facts are looked up, never asked. Use when the user says \"grill me\", \"stress-test this plan\", \"poke holes in this\", \"what am I missing\", \"challenge my design\" or \"interview me about this\", or hands over a request too vague to start on. Also covers grilling a plan against a project's glossary and decision records (\"grill with docs\"). Not for reviewing code, not for turning an agreed plan into a document, and not for one quick clarifying question on an otherwise clear task.",
+  "license": "MIT",
+  "words": 1458,
+  "sources": [
+   {
+    "repo": "the-inconvenience-store/skills",
+    "path": "skills/grilling/SKILL.md",
+    "commit": "310e3928711c468b824831a8933a8cdc080db6a1",
+    "license": "MIT",
+    "url": "https://github.com/the-inconvenience-store/skills/blob/310e3928711c468b824831a8933a8cdc080db6a1/skills/grilling/SKILL.md"
+   },
+   {
+    "repo": "dougborg/harness-kit",
+    "path": "claude-skills/grilling/SKILL.md",
+    "commit": "58d9239805b2c2c290c55a180cd3f539c928d802",
+    "license": "Apache-2.0",
+    "url": "https://github.com/dougborg/harness-kit/blob/58d9239805b2c2c290c55a180cd3f539c928d802/claude-skills/grilling/SKILL.md"
+   },
+   {
+    "repo": "rengwu/wayfinder-maps",
+    "path": "skills/grill-me/SKILL.md",
+    "commit": "94a3be97d937db06574c15515ad8c0cd23854ffd",
+    "license": "MIT",
+    "url": "https://github.com/rengwu/wayfinder-maps/blob/94a3be97d937db06574c15515ad8c0cd23854ffd/skills/grill-me/SKILL.md"
+   },
+   {
+    "repo": "rengwu/wayfinder-maps",
+    "path": "skills/.optional/grill-with-docs/SKILL.md",
+    "commit": "94a3be97d937db06574c15515ad8c0cd23854ffd",
+    "license": "MIT",
+    "url": "https://github.com/rengwu/wayfinder-maps/blob/94a3be97d937db06574c15515ad8c0cd23854ffd/skills/.optional/grill-with-docs/SKILL.md"
+   },
+   {
+    "repo": "leobbaroni/cockpit",
+    "path": "skills/grilling/SKILL.md",
+    "commit": "67ad0773258f64a5e4a1bdbc0c3e7d757fc4fa84",
+    "license": "MIT",
+    "url": "https://github.com/leobbaroni/cockpit/blob/67ad0773258f64a5e4a1bdbc0c3e7d757fc4fa84/skills/grilling/SKILL.md"
+   },
+   {
+    "repo": "max4c/skills",
+    "path": "skills/grill-me/SKILL.md",
+    "commit": "825b94d5c28b81d5cf1c66ce2f474dc2d3c87048",
+    "license": "MIT",
+    "url": "https://github.com/max4c/skills/blob/825b94d5c28b81d5cf1c66ce2f474dc2d3c87048/skills/grill-me/SKILL.md"
+   },
+   {
+    "repo": "max4c/skills",
+    "path": "skills/grill-with-docs/SKILL.md",
+    "commit": "825b94d5c28b81d5cf1c66ce2f474dc2d3c87048",
+    "license": "MIT",
+    "url": "https://github.com/max4c/skills/blob/825b94d5c28b81d5cf1c66ce2f474dc2d3c87048/skills/grill-with-docs/SKILL.md"
+   },
+   {
+    "repo": "xu91102/claude-everything-Workflow",
+    "path": "skills/grilling/SKILL.md",
+    "commit": "f1709d1bbbef306b6b73e4f0e9e1b40498015c6d",
+    "license": "MIT",
+    "url": "https://github.com/xu91102/claude-everything-Workflow/blob/f1709d1bbbef306b6b73e4f0e9e1b40498015c6d/skills/grilling/SKILL.md"
+   },
+   {
+    "repo": "Ezra144israel/governed-agent-skills",
+    "path": "skills/grilling/SKILL.md",
+    "commit": "42ebf83a86e2afa2864849afc4bff2aee6d41c22",
+    "license": "MIT",
+    "url": "https://github.com/Ezra144israel/governed-agent-skills/blob/42ebf83a86e2afa2864849afc4bff2aee6d41c22/skills/grilling/SKILL.md"
+   },
+   {
+    "repo": "kostachernyshov/skills",
+    "path": "skills/core/grilling/SKILL.md",
+    "commit": "c1441756bd57a99d6972524bebe3e0e9fe6f0b06",
+    "license": "MIT",
+    "url": "https://github.com/kostachernyshov/skills/blob/c1441756bd57a99d6972524bebe3e0e9fe6f0b06/skills/core/grilling/SKILL.md"
+   },
+   {
+    "repo": "jjilli/fable-flow",
+    "path": "skills/grilling/SKILL.md",
+    "commit": "4bcb8de23f4e418a31f773b1bbd5b534a56421ff",
+    "license": "MIT",
+    "url": "https://github.com/jjilli/fable-flow/blob/4bcb8de23f4e418a31f773b1bbd5b534a56421ff/skills/grilling/SKILL.md"
+   },
+   {
+    "repo": "Krtiiik/skills",
+    "path": "skills/grilling/SKILL.md",
+    "commit": "b886d60df44ffdab9167ea25c4b4c08c8cab6a2f",
+    "license": "MIT",
+    "url": "https://github.com/Krtiiik/skills/blob/b886d60df44ffdab9167ea25c4b4c08c8cab6a2f/skills/grilling/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "handoff",
+  "name": "handoff",
+  "description": "Write a handoff so a fresh session, another agent or a person can continue unfinished work without re-deriving it: the goal, what is done and what is not, decisions and why, what was tried and failed, what was checked versus assumed, and one exact next step. Use when the user says \"hand off\", \"write a handoff\", \"wrap up\", \"save state\", \"I'm running out of context\", \"we'll continue later\" or \"pass this to another agent\", or is about to clear the session or switch tool, branch or machine mid-task. Also covers resuming from a handoff and checking it against the repository's live state. Not for finished work (the commit and pull request record that), not for delegating a task to a worker, and not for summarising a conversation for its own sake.",
+  "license": "MIT",
+  "words": 1646,
+  "sources": [
+   {
+    "repo": "the-inconvenience-store/skills",
+    "path": "skills/handoff/SKILL.md",
+    "commit": "310e3928711c468b824831a8933a8cdc080db6a1",
+    "license": "MIT",
+    "url": "https://github.com/the-inconvenience-store/skills/blob/310e3928711c468b824831a8933a8cdc080db6a1/skills/handoff/SKILL.md"
+   },
+   {
+    "repo": "max4c/skills",
+    "path": "skills/handoff/SKILL.md",
+    "commit": "825b94d5c28b81d5cf1c66ce2f474dc2d3c87048",
+    "license": "MIT",
+    "url": "https://github.com/max4c/skills/blob/825b94d5c28b81d5cf1c66ce2f474dc2d3c87048/skills/handoff/SKILL.md"
+   },
+   {
+    "repo": "blauwtje/exo",
+    "path": "skills/handoff/SKILL.md",
+    "commit": "3ad0382faf50758cd4256b21efcc09217936e0e6",
+    "license": "MIT",
+    "url": "https://github.com/blauwtje/exo/blob/3ad0382faf50758cd4256b21efcc09217936e0e6/skills/handoff/SKILL.md"
+   },
+   {
+    "repo": "kopfwelt/skills",
+    "path": "skills/workflow/handoff/SKILL.md",
+    "commit": "87b92c0b427f64b3d7bcb7f9a1e5cf74ba10bab0",
+    "license": "MIT",
+    "url": "https://github.com/kopfwelt/skills/blob/87b92c0b427f64b3d7bcb7f9a1e5cf74ba10bab0/skills/workflow/handoff/SKILL.md"
+   },
+   {
+    "repo": "ziazon/zizi-skills",
+    "path": "skills/handoff/SKILL.md",
+    "commit": "424355fde697caaccd070148fb4ca2ab70c7068f",
+    "license": "MIT",
+    "url": "https://github.com/ziazon/zizi-skills/blob/424355fde697caaccd070148fb4ca2ab70c7068f/skills/handoff/SKILL.md"
+   },
+   {
+    "repo": "joesys/joesys-skills",
+    "path": "codex-skills/handoff/SKILL.md",
+    "commit": "99ea8fe198d5d2da0ec16055a0463d634e6c5a87",
+    "license": "MIT",
+    "url": "https://github.com/joesys/joesys-skills/blob/99ea8fe198d5d2da0ec16055a0463d634e6c5a87/codex-skills/handoff/SKILL.md"
+   },
+   {
+    "repo": "jcottam/agent-resources",
+    "path": "skills/productivity/handoff/SKILL.md",
+    "commit": "3bf13854aab5a42aa061d5f06950bcd07d6657e1",
+    "license": "MIT",
+    "url": "https://github.com/jcottam/agent-resources/blob/3bf13854aab5a42aa061d5f06950bcd07d6657e1/skills/productivity/handoff/SKILL.md"
+   },
+   {
+    "repo": "oprogramadorreal/optimus-claude",
+    "path": "skills/handoff/SKILL.md",
+    "commit": "9c53dac8256455140cfeb6938bd9d3786f940c32",
+    "license": "MIT",
+    "url": "https://github.com/oprogramadorreal/optimus-claude/blob/9c53dac8256455140cfeb6938bd9d3786f940c32/skills/handoff/SKILL.md"
+   },
+   {
+    "repo": "marinvch/Cortex",
+    "path": "skills/handoff/SKILL.md",
+    "commit": "7287e5f9c4b569641a8950ecf3056864d58fdfd5",
+    "license": "MIT",
+    "url": "https://github.com/marinvch/Cortex/blob/7287e5f9c4b569641a8950ecf3056864d58fdfd5/skills/handoff/SKILL.md"
+   },
+   {
+    "repo": "xu91102/claude-everything-Workflow",
+    "path": "skills/handoff/SKILL.md",
+    "commit": "f1709d1bbbef306b6b73e4f0e9e1b40498015c6d",
+    "license": "MIT",
+    "url": "https://github.com/xu91102/claude-everything-Workflow/blob/f1709d1bbbef306b6b73e4f0e9e1b40498015c6d/skills/handoff/SKILL.md"
+   },
+   {
+    "repo": "agentwolf27/claude-skills",
+    "path": "skills/handoff/SKILL.md",
+    "commit": "d4cc0090f60fab79f9c216fef4defbf2f4e67faa",
+    "license": "MIT",
+    "url": "https://github.com/agentwolf27/claude-skills/blob/d4cc0090f60fab79f9c216fef4defbf2f4e67faa/skills/handoff/SKILL.md"
+   },
+   {
+    "repo": "borkweb/skills",
+    "path": "skills/core/handoff/SKILL.md",
+    "commit": "dbd3c369390f19aecfc11f7fb1b16143ce8bf0c9",
+    "license": "MIT",
+    "url": "https://github.com/borkweb/skills/blob/dbd3c369390f19aecfc11f7fb1b16143ce8bf0c9/skills/core/handoff/SKILL.md"
+   },
+   {
+    "repo": "sabilmakbar/claude-session-kit",
+    "path": "skills/handoff/SKILL.md",
+    "commit": "d08c19a58679ebd2b7106d2714dd4c0282d525dc",
+    "license": "MIT",
+    "url": "https://github.com/sabilmakbar/claude-session-kit/blob/d08c19a58679ebd2b7106d2714dd4c0282d525dc/skills/handoff/SKILL.md"
+   },
+   {
+    "repo": "iuripereira/deltaspec",
+    "path": "skills/handoff/SKILL.md",
+    "commit": "0d212d3cec337b137ddc591584f7c8c0f4829f68",
+    "license": "MIT",
+    "url": "https://github.com/iuripereira/deltaspec/blob/0d212d3cec337b137ddc591584f7c8c0f4829f68/skills/handoff/SKILL.md"
+   },
+   {
+    "repo": "SukbeomH/HExoskeleton",
+    "path": "skills/handoff/SKILL.md",
+    "commit": "7fdcad7138b88d1d7d4049187d636eda0afcf3a6",
+    "license": "MIT",
+    "url": "https://github.com/SukbeomH/HExoskeleton/blob/7fdcad7138b88d1d7d4049187d636eda0afcf3a6/skills/handoff/SKILL.md"
+   },
+   {
+    "repo": "jiahao-shao1/sjh-skills",
+    "path": "skills/handoff/SKILL.md",
+    "commit": "80142e9840721c1d641e254b6baf2865c9cef40d",
+    "license": "MIT",
+    "url": "https://github.com/jiahao-shao1/sjh-skills/blob/80142e9840721c1d641e254b6baf2865c9cef40d/skills/handoff/SKILL.md"
+   },
+   {
+    "repo": "ananthanandanan/skills",
+    "path": "skills/engineering/handoff/SKILL.md",
+    "commit": "6e158023308d83110270dc3319487099930c3df6",
+    "license": "MIT",
+    "url": "https://github.com/ananthanandanan/skills/blob/6e158023308d83110270dc3319487099930c3df6/skills/engineering/handoff/SKILL.md"
+   },
+   {
+    "repo": "rengwu/wayfinder-maps",
+    "path": "skills/.optional/handoff/SKILL.md",
+    "commit": "94a3be97d937db06574c15515ad8c0cd23854ffd",
+    "license": "MIT",
+    "url": "https://github.com/rengwu/wayfinder-maps/blob/94a3be97d937db06574c15515ad8c0cd23854ffd/skills/.optional/handoff/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "improve-codebase-architecture",
+  "name": "improve-codebase-architecture",
+  "description": "Survey an existing codebase for architectural friction and turn it into a short, ranked list of deepening candidates (shallow modules, pass-through layers, scattered knowledge, leaked ordering or error rules, code that is hard to test through its interface), then work through the one the user picks. Read-only until the user chooses. Use when the user asks to \"improve the architecture\", \"find refactoring opportunities\", \"make this codebase easier to test or navigate\", \"where is this too tangled\", or when the same scattered code keeps being changed. Not for designing a new module from scratch (see codebase-design), reviewing a diff, or carrying out the refactor itself.",
+  "license": "MIT",
+  "words": 1136,
+  "sources": [
+   {
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/improve-codebase-architecture/SKILL.md",
+    "commit": "84fdeffd12f2ee307994d1eb6feb48173b6e0502",
+    "license": "MIT",
+    "url": "https://github.com/mattpocock/skills/blob/84fdeffd12f2ee307994d1eb6feb48173b6e0502/skills/engineering/improve-codebase-architecture/SKILL.md"
+   },
+   {
+    "repo": "xu91102/claude-everything-Workflow",
+    "path": "skills/improve-codebase-architecture/SKILL.md",
+    "commit": "f1709d1bbbef306b6b73e4f0e9e1b40498015c6d",
+    "license": "MIT",
+    "url": "https://github.com/xu91102/claude-everything-Workflow/blob/f1709d1bbbef306b6b73e4f0e9e1b40498015c6d/skills/improve-codebase-architecture/SKILL.md"
+   },
+   {
+    "repo": "mascah/skills",
+    "path": "skills/improve-codebase-architecture/SKILL.md",
+    "commit": "3490744bd9065a67fbff94a731c7386dfd5057a2",
+    "license": "MIT",
+    "url": "https://github.com/mascah/skills/blob/3490744bd9065a67fbff94a731c7386dfd5057a2/skills/improve-codebase-architecture/SKILL.md"
+   },
+   {
+    "repo": "rengwu/wayfinder-maps",
+    "path": "skills/.optional/improve-codebase-architecture/SKILL.md",
+    "commit": "94a3be97d937db06574c15515ad8c0cd23854ffd",
+    "license": "MIT",
+    "url": "https://github.com/rengwu/wayfinder-maps/blob/94a3be97d937db06574c15515ad8c0cd23854ffd/skills/.optional/improve-codebase-architecture/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "performing-code-review",
+  "name": "performing-code-review",
+  "description": "Review a diff, branch, pull request or set of files as the reviewer - pin the exact change and its base, check it against the spec and the repo's own standards, find real defects that have a reachable trigger, verify every finding against the code, and report severity-ordered findings plus what was not checked. Read-only unless the user asks for fixes. Use when the user says \"review this PR\", \"review my changes\", \"review since main\", \"code review this branch\", \"is this ready to merge\", \"check this diff\" or \"does this match the spec\". Not for asking someone else to review your work (requesting-code-review), answering review comments (receiving-code-review), checking your own work before submitting it (self-review-before-submitting), or auditing a whole codebase for vulnerabilities.",
+  "license": "MIT",
+  "words": 2007,
+  "sources": [
+   {
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/code-review/SKILL.md",
+    "commit": "84fdeffd12f2ee307994d1eb6feb48173b6e0502",
+    "license": "MIT",
+    "url": "https://github.com/mattpocock/skills/blob/84fdeffd12f2ee307994d1eb6feb48173b6e0502/skills/engineering/code-review/SKILL.md"
+   },
+   {
+    "repo": "rengwu/wayfinder-maps",
+    "path": "skills/.optional/review-code/SKILL.md",
+    "commit": "94a3be97d937db06574c15515ad8c0cd23854ffd",
+    "license": "MIT",
+    "url": "https://github.com/rengwu/wayfinder-maps/blob/94a3be97d937db06574c15515ad8c0cd23854ffd/skills/.optional/review-code/SKILL.md"
+   },
+   {
+    "repo": "ioncache/ioncache-ai-tools",
+    "path": "skills/review-code/SKILL.md",
+    "commit": "75881deec9066e25b4aad8fed57d937611007085",
+    "license": "MIT",
+    "url": "https://github.com/ioncache/ioncache-ai-tools/blob/75881deec9066e25b4aad8fed57d937611007085/skills/review-code/SKILL.md"
+   },
+   {
+    "repo": "oprogramadorreal/optimus-claude",
+    "path": "skills/code-review/SKILL.md",
+    "commit": "9c53dac8256455140cfeb6938bd9d3786f940c32",
+    "license": "MIT",
+    "url": "https://github.com/oprogramadorreal/optimus-claude/blob/9c53dac8256455140cfeb6938bd9d3786f940c32/skills/code-review/SKILL.md"
+   },
+   {
+    "repo": "xu91102/claude-everything-Workflow",
+    "path": "skills/code-review/SKILL.md",
+    "commit": "f1709d1bbbef306b6b73e4f0e9e1b40498015c6d",
+    "license": "MIT",
+    "url": "https://github.com/xu91102/claude-everything-Workflow/blob/f1709d1bbbef306b6b73e4f0e9e1b40498015c6d/skills/code-review/SKILL.md"
+   },
+   {
+    "repo": "igmarin/rails-agent-skills",
+    "path": "skills/code-quality/code-review/SKILL.md",
+    "commit": "93e6a213a2ae3910245fd3ad324bfbf3c669c6f7",
+    "license": "MIT",
+    "url": "https://github.com/igmarin/rails-agent-skills/blob/93e6a213a2ae3910245fd3ad324bfbf3c669c6f7/skills/code-quality/code-review/SKILL.md"
+   },
+   {
+    "repo": "kajisho5/ffmpeg-skill",
+    "path": ".claude/skills/code-review/SKILL.md",
+    "commit": "f02bab420312cde013f02602007654b9d381fe8d",
+    "license": "MIT",
+    "url": "https://github.com/kajisho5/ffmpeg-skill/blob/f02bab420312cde013f02602007654b9d381fe8d/.claude/skills/code-review/SKILL.md"
+   },
+   {
+    "repo": "szarkans/multi",
+    "path": "skills/code-review/SKILL.md",
+    "commit": "160100e0704ff94b0d83420124d30de60f40219b",
+    "license": "MIT",
+    "url": "https://github.com/szarkans/multi/blob/160100e0704ff94b0d83420124d30de60f40219b/skills/code-review/SKILL.md"
+   },
+   {
+    "repo": "yimwoo/hotl-plugin",
+    "path": "skills/code-review/SKILL.md",
+    "commit": "d86bf87181adcef822c091f544c0a313ddbb40a7",
+    "license": "MIT",
+    "url": "https://github.com/yimwoo/hotl-plugin/blob/d86bf87181adcef822c091f544c0a313ddbb40a7/skills/code-review/SKILL.md"
+   },
+   {
+    "repo": "mascah/skills",
+    "path": "skills/code-review/SKILL.md",
+    "commit": "3490744bd9065a67fbff94a731c7386dfd5057a2",
+    "license": "MIT",
+    "url": "https://github.com/mascah/skills/blob/3490744bd9065a67fbff94a731c7386dfd5057a2/skills/code-review/SKILL.md"
+   },
+   {
+    "repo": "cheng6563/litepowers",
+    "path": "skills/code-review/SKILL.md",
+    "commit": "0ac11c94da5701389e645e168389b359e44f4849",
+    "license": "MIT",
+    "url": "https://github.com/cheng6563/litepowers/blob/0ac11c94da5701389e645e168389b359e44f4849/skills/code-review/SKILL.md"
+   },
+   {
+    "repo": "rolling-codes/dev-workflow-pack",
+    "path": "skills/code-review/SKILL.md",
+    "commit": "d3deb317e7e642ed4451ecb38fd6d49f333c215f",
+    "license": "MIT",
+    "url": "https://github.com/rolling-codes/dev-workflow-pack/blob/d3deb317e7e642ed4451ecb38fd6d49f333c215f/skills/code-review/SKILL.md"
+   },
+   {
+    "repo": "yowcow/dude",
+    "path": "skills/review-code/SKILL.md",
+    "commit": "036a23dcf932306e675d36e4ef8d9b035aeae471",
+    "license": "MIT",
+    "url": "https://github.com/yowcow/dude/blob/036a23dcf932306e675d36e4ef8d9b035aeae471/skills/review-code/SKILL.md"
+   },
+   {
+    "repo": "arbor-ai-inc/cadence",
+    "path": "skills/code-review/SKILL.md",
+    "commit": "3733b08becffda060ccb1ef634febde97bee38a2",
+    "license": "Apache-2.0",
+    "url": "https://github.com/arbor-ai-inc/cadence/blob/3733b08becffda060ccb1ef634febde97bee38a2/skills/code-review/SKILL.md"
+   },
+   {
+    "repo": "helderberto/agent-skills",
+    "path": "skills/code-review/SKILL.md",
+    "commit": "9da6f631c6375f9ebc7ee14ffeee4598dc7e446c",
+    "license": "MIT",
+    "url": "https://github.com/helderberto/agent-skills/blob/9da6f631c6375f9ebc7ee14ffeee4598dc7e446c/skills/code-review/SKILL.md"
+   },
+   {
+    "repo": "painhardcore/pstack",
+    "path": "skills/interrogate/SKILL.md",
+    "commit": "04830a98367e41c79d1565e0c4903cc6ddedce1b",
+    "license": "MIT",
+    "url": "https://github.com/painhardcore/pstack/blob/04830a98367e41c79d1565e0c4903cc6ddedce1b/skills/interrogate/SKILL.md"
+   },
+   {
+    "repo": "B16B1RD/bb-writ",
+    "path": "skills/interrogate/SKILL.md",
+    "commit": "b7fbcc9da6c31f427f2cba8aa8c0b280d5393341",
+    "license": "MIT",
+    "url": "https://github.com/B16B1RD/bb-writ/blob/b7fbcc9da6c31f427f2cba8aa8c0b280d5393341/skills/interrogate/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "prototype",
+  "name": "prototype",
+  "description": "Build a throwaway prototype that answers one design question before the real build - whether a state model or piece of logic holds up on awkward cases, what a screen could look like, or whether a library, API or approach behaves the way you need. Use when the user says \"prototype this\", \"spike it\", \"mock it up\", \"let me try it before we build it\", \"does this state model hold up\", \"what should this look like\", \"try both approaches\", or when a plan has an open question that is cheaper to run than to argue about. Writes the question down first, builds the smallest runnable thing, keeps the answer and lets the code go. Not for production code, a feature whose design is already decided, writing a spec, or fixing a bug.",
+  "license": "MIT",
+  "words": 1339,
+  "sources": [
+   {
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/prototype/SKILL.md",
+    "commit": "84fdeffd12f2ee307994d1eb6feb48173b6e0502",
+    "license": "MIT",
+    "url": "https://github.com/mattpocock/skills/blob/84fdeffd12f2ee307994d1eb6feb48173b6e0502/skills/engineering/prototype/SKILL.md"
+   },
+   {
+    "repo": "nyelonong/galdr",
+    "path": "skills/prototype/SKILL.md",
+    "commit": "5a1361fa0980ad991a8938382051b69f78a998de",
+    "license": "MIT",
+    "url": "https://github.com/nyelonong/galdr/blob/5a1361fa0980ad991a8938382051b69f78a998de/skills/prototype/SKILL.md"
+   },
+   {
+    "repo": "maajix/Plumbline",
+    "path": "skills/prototype/SKILL.md",
+    "commit": "7eee82bfe126a679a93c458b5639808d9824098a",
+    "license": "MIT",
+    "url": "https://github.com/maajix/Plumbline/blob/7eee82bfe126a679a93c458b5639808d9824098a/skills/prototype/SKILL.md"
+   },
+   {
+    "repo": "mascah/skills",
+    "path": "skills/prototype/SKILL.md",
+    "commit": "3490744bd9065a67fbff94a731c7386dfd5057a2",
+    "license": "MIT",
+    "url": "https://github.com/mascah/skills/blob/3490744bd9065a67fbff94a731c7386dfd5057a2/skills/prototype/SKILL.md"
+   },
+   {
+    "repo": "rengwu/wayfinder-maps",
+    "path": "skills/prototype/SKILL.md",
+    "commit": "94a3be97d937db06574c15515ad8c0cd23854ffd",
+    "license": "MIT",
+    "url": "https://github.com/rengwu/wayfinder-maps/blob/94a3be97d937db06574c15515ad8c0cd23854ffd/skills/prototype/SKILL.md"
    }
   ],
   "refactored": "2026-10-20"
@@ -66,7 +904,7 @@
   "name": "requesting-code-review",
   "description": "Get a change independently reviewed against its requirements before it moves on. Use after finishing a task or a major feature, after fixing a complex bug, and before merging, or when the user asks for \"a code review\", \"a second pair of eyes\", \"a security check\" or \"review before merge\". Covers what to give the reviewer, what a usable review contains, and how to act on it.",
   "license": "MIT",
-  "words": 852,
+  "words": 879,
   "sources": [
    {
     "repo": "obra/superpowers",
@@ -100,11 +938,184 @@
   "refactored": "2026-10-20"
  },
  {
+  "slug": "research",
+  "name": "research",
+  "description": "Investigate a bounded question against primary sources (official docs, source code, specifications, original papers, first-party data) and report findings in which each consequential claim is cited, dated or versioned, and marked as stated by a source, inferred, or unconfirmed. Use when the user says \"research X\", \"look into\", \"check the docs\", \"what does the spec say\", \"find out how Y behaves\", or when a decision depends on an outside fact that memory could get wrong, such as how a library behaves at the installed version. Not for questions the project's own code answers, explaining a well-known concept, or broad multi-source reports and market surveys.",
+  "license": "MIT",
+  "words": 1149,
+  "sources": [
+   {
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/research/SKILL.md",
+    "commit": "84fdeffd12f2ee307994d1eb6feb48173b6e0502",
+    "license": "MIT",
+    "url": "https://github.com/mattpocock/skills/blob/84fdeffd12f2ee307994d1eb6feb48173b6e0502/skills/engineering/research/SKILL.md"
+   },
+   {
+    "repo": "mascah/skills",
+    "path": "skills/research/SKILL.md",
+    "commit": "3490744bd9065a67fbff94a731c7386dfd5057a2",
+    "license": "MIT",
+    "url": "https://github.com/mascah/skills/blob/3490744bd9065a67fbff94a731c7386dfd5057a2/skills/research/SKILL.md"
+   },
+   {
+    "repo": "blauwtje/exo",
+    "path": "skills/research/SKILL.md",
+    "commit": "3ad0382faf50758cd4256b21efcc09217936e0e6",
+    "license": "MIT",
+    "url": "https://github.com/blauwtje/exo/blob/3ad0382faf50758cd4256b21efcc09217936e0e6/skills/research/SKILL.md"
+   },
+   {
+    "repo": "thewinci/local-rag",
+    "path": "skills/research/SKILL.md",
+    "commit": "e30e4b62385b827b953c00a4a283b787707018cc",
+    "license": "Apache-2.0",
+    "url": "https://github.com/thewinci/local-rag/blob/e30e4b62385b827b953c00a4a283b787707018cc/skills/research/SKILL.md"
+   },
+   {
+    "repo": "tuan3w/obsidian-vault-agent",
+    "path": "skills/research/SKILL.md",
+    "commit": "a0069c0c640c2a53b5c17f3cb46e5d04da485511",
+    "license": "MIT",
+    "url": "https://github.com/tuan3w/obsidian-vault-agent/blob/a0069c0c640c2a53b5c17f3cb46e5d04da485511/skills/research/SKILL.md"
+   },
+   {
+    "repo": "jsegov/shipspec-claude-code-plugin",
+    "path": "skills/research/SKILL.md",
+    "commit": "8fd5d9521c1881aa05fb99802ef5e8be8f32c747",
+    "license": "MIT",
+    "url": "https://github.com/jsegov/shipspec-claude-code-plugin/blob/8fd5d9521c1881aa05fb99802ef5e8be8f32c747/skills/research/SKILL.md"
+   },
+   {
+    "repo": "griffinwork40/agent-framework",
+    "path": "skills/research/SKILL.md",
+    "commit": "9a696093af642c6f01ee6790fbd3e61f86694350",
+    "license": "Apache-2.0",
+    "url": "https://github.com/griffinwork40/agent-framework/blob/9a696093af642c6f01ee6790fbd3e61f86694350/skills/research/SKILL.md"
+   },
+   {
+    "repo": "rengwu/wayfinder-maps",
+    "path": "skills/research/SKILL.md",
+    "commit": "94a3be97d937db06574c15515ad8c0cd23854ffd",
+    "license": "MIT",
+    "url": "https://github.com/rengwu/wayfinder-maps/blob/94a3be97d937db06574c15515ad8c0cd23854ffd/skills/research/SKILL.md"
+   },
+   {
+    "repo": "dpesch/mantisbt-claude-plugin",
+    "path": "skills/research/SKILL.md",
+    "commit": "e03e3b92be27e865f986ac9c9abec65284edf432",
+    "license": "MIT",
+    "url": "https://github.com/dpesch/mantisbt-claude-plugin/blob/e03e3b92be27e865f986ac9c9abec65284edf432/skills/research/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "resolving-merge-conflicts",
+  "name": "resolving-merge-conflicts",
+  "description": "Resolve an in-progress git merge, rebase or cherry-pick conflict - find out what each side was trying to do, resolve each hunk without inventing behaviour, run the project's checks, then finish the operation. Use when git reports CONFLICT, files contain conflict markers, git status says \"unmerged paths\" or \"rebase in progress\", or the user says \"fix the merge conflicts\", \"resolve this rebase\" or \"sort out the conflict\". It never pushes, force-pushes or aborts on its own. Not for avoiding conflicts, choosing a branching strategy, or undoing a finished merge.",
+  "license": "MIT",
+  "words": 870,
+  "sources": [
+   {
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/resolving-merge-conflicts/SKILL.md",
+    "commit": "84fdeffd12f2ee307994d1eb6feb48173b6e0502",
+    "license": "MIT",
+    "url": "https://github.com/mattpocock/skills/blob/84fdeffd12f2ee307994d1eb6feb48173b6e0502/skills/engineering/resolving-merge-conflicts/SKILL.md"
+   },
+   {
+    "repo": "MokeyBytes/capstan",
+    "path": "skills/resolving-merge-conflicts/SKILL.md",
+    "commit": "77e71637a8eb0b66f83082d3678be540c463c289",
+    "license": "MIT",
+    "url": "https://github.com/MokeyBytes/capstan/blob/77e71637a8eb0b66f83082d3678be540c463c289/skills/resolving-merge-conflicts/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "self-review-before-submitting",
+  "name": "self-review-before-submitting",
+  "description": "Run the author's own completeness pass on a change before opening a pull request or asking for review - list every requirement as met or unmet with evidence, check that each new test can actually fail, find what the change made false, try unusual spellings of anything parsed, check failure direction and early exits, and run the project's checks with real output. Use when a task is finished but not yet submitted, or when the user says \"self-review\", \"before I open the PR\", \"am I done\", \"is this ready for review\" or \"check my work before pushing\". This is the author's check, not an independent review. Not for reviewing someone else's change (performing-code-review), asking a reviewer (requesting-code-review), or the test-first cycle (test-driven-development).",
+  "license": "MIT",
+  "words": 1356,
+  "sources": [
+   {
+    "repo": "tedeuxx/tadeumendonca-skills",
+    "path": "skills/code-review/SKILL.md",
+    "commit": "12e359720ab5b070c804ec346380f9327eb4d98c",
+    "license": "MIT",
+    "url": "https://github.com/tedeuxx/tadeumendonca-skills/blob/12e359720ab5b070c804ec346380f9327eb4d98c/skills/code-review/SKILL.md"
+   },
+   {
+    "repo": "rolling-codes/dev-workflow-pack",
+    "path": "skills/code-review/SKILL.md",
+    "commit": "d3deb317e7e642ed4451ecb38fd6d49f333c215f",
+    "license": "MIT",
+    "url": "https://github.com/rolling-codes/dev-workflow-pack/blob/d3deb317e7e642ed4451ecb38fd6d49f333c215f/skills/code-review/SKILL.md"
+   },
+   {
+    "repo": "xu91102/claude-everything-Workflow",
+    "path": "skills/code-review/SKILL.md",
+    "commit": "f1709d1bbbef306b6b73e4f0e9e1b40498015c6d",
+    "license": "MIT",
+    "url": "https://github.com/xu91102/claude-everything-Workflow/blob/f1709d1bbbef306b6b73e4f0e9e1b40498015c6d/skills/code-review/SKILL.md"
+   },
+   {
+    "repo": "tapway/tapway-superpowers",
+    "path": "skills/code-review/SKILL.md",
+    "commit": "775a7b0ebe5e6433ef67d90270ee00b1a3cb2988",
+    "license": "MIT",
+    "url": "https://github.com/tapway/tapway-superpowers/blob/775a7b0ebe5e6433ef67d90270ee00b1a3cb2988/skills/code-review/SKILL.md"
+   },
+   {
+    "repo": "kajisho5/ffmpeg-skill",
+    "path": ".claude/skills/code-review/SKILL.md",
+    "commit": "f02bab420312cde013f02602007654b9d381fe8d",
+    "license": "MIT",
+    "url": "https://github.com/kajisho5/ffmpeg-skill/blob/f02bab420312cde013f02602007654b9d381fe8d/.claude/skills/code-review/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "subagent-driven-development",
+  "name": "subagent-driven-development",
+  "description": "Execute an approved written plan one task at a time in the current session. A fresh worker (subagent) implements each task from a self-contained brief, a separate review checks it against the task's requirements before the next task starts, and one final review covers the whole change. Use when the user hands over a plan with mostly independent tasks and says \"execute the plan\", \"work through these tasks with subagents\" or \"subagent-driven\". Covers briefs, worker status handling, per-task review, a bounded fix loop, a progress ledger that survives lost context, and model choice. Not for independent problems to run concurrently (see dispatching-parallel-agents), writing the plan, tightly coupled tasks, or one small change.",
+  "license": "MIT",
+  "words": 1881,
+  "sources": [
+   {
+    "repo": "obra/superpowers",
+    "path": "skills/subagent-driven-development/SKILL.md",
+    "commit": "44c9b2d6e889982ac18c27d05a19fefe335194e1",
+    "license": "MIT",
+    "url": "https://github.com/obra/superpowers/blob/44c9b2d6e889982ac18c27d05a19fefe335194e1/skills/subagent-driven-development/SKILL.md"
+   },
+   {
+    "repo": "lsy041015/orchestra",
+    "path": "skills/subagent-driven-development/SKILL.md",
+    "commit": "d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5",
+    "license": "MIT",
+    "url": "https://github.com/lsy041015/orchestra/blob/d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5/skills/subagent-driven-development/SKILL.md"
+   },
+   {
+    "repo": "thepragmaticbear/bearpaws",
+    "path": "skills/subagent-driven-development/SKILL.md",
+    "commit": "9141dd043814d5e5c292d5d9c619adbdffdc4a05",
+    "license": "MIT",
+    "url": "https://github.com/thepragmaticbear/bearpaws/blob/9141dd043814d5e5c292d5d9c619adbdffdc4a05/skills/subagent-driven-development/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
   "slug": "systematic-debugging",
   "name": "systematic-debugging",
-  "description": "Find the root cause of a bug before changing any code. Use whenever something is already broken or behaving unexpectedly - a failing or flaky test, crash, exception, stack trace, regression, build break, performance problem or integration failure - and especially when guessing at a fix is tempting. Not for writing new features or reviewing code that works.",
+  "description": "Find the root cause of a bug before changing any code. Use whenever something is already broken or behaving unexpectedly - a failing or flaky test, crash, exception, stack trace, regression, build break, performance problem or integration failure - when the user says \"debug this\", \"why is this failing\", \"I can't reproduce it\" or \"it only fails sometimes\", and especially when guessing at a fix is tempting. Covers building a repeatable reproduction, ranking causes by what they predict, one-change tests, and a regression test at the right seam. Not for writing new features or reviewing code that works.",
   "license": "MIT",
-  "words": 1508,
+  "words": 2165,
   "sources": [
    {
     "repo": "obra/superpowers",
@@ -126,6 +1137,34 @@
     "commit": "d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5",
     "license": "MIT",
     "url": "https://github.com/lsy041015/orchestra/blob/d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5/skills/systematic-debugging/SKILL.md"
+   },
+   {
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/diagnosing-bugs/SKILL.md",
+    "commit": "84fdeffd12f2ee307994d1eb6feb48173b6e0502",
+    "license": "MIT",
+    "url": "https://github.com/mattpocock/skills/blob/84fdeffd12f2ee307994d1eb6feb48173b6e0502/skills/engineering/diagnosing-bugs/SKILL.md"
+   },
+   {
+    "repo": "dougborg/harness-kit",
+    "path": "claude-skills/diagnosing-bugs/SKILL.md",
+    "commit": "58d9239805b2c2c290c55a180cd3f539c928d802",
+    "license": "Apache-2.0",
+    "url": "https://github.com/dougborg/harness-kit/blob/58d9239805b2c2c290c55a180cd3f539c928d802/claude-skills/diagnosing-bugs/SKILL.md"
+   },
+   {
+    "repo": "haru3613/harness-ship",
+    "path": "skills/diagnose/SKILL.md",
+    "commit": "84b3e43fcf4e29b722bc63d8a716e1ec2036e187",
+    "license": "MIT",
+    "url": "https://github.com/haru3613/harness-ship/blob/84b3e43fcf4e29b722bc63d8a716e1ec2036e187/skills/diagnose/SKILL.md"
+   },
+   {
+    "repo": "markusleben/ha-nova",
+    "path": "skills/diagnose/SKILL.md",
+    "commit": "3d26b72a3f51e6ab0c6ce420efbfa6799dd9787f",
+    "license": "MIT",
+    "url": "https://github.com/markusleben/ha-nova/blob/3d26b72a3f51e6ab0c6ce420efbfa6799dd9787f/skills/diagnose/SKILL.md"
    }
   ],
   "refactored": "2026-10-20"
@@ -135,7 +1174,7 @@
   "name": "test-driven-development",
   "description": "Drive a feature, bug fix, refactor or behavior change with strict red-green-refactor - write one failing test, watch it fail for the right reason, write the least code that passes, then clean up while green. Use before writing any implementation code, when fixing a bug, or when the user says \"TDD\", \"test first\" or \"red-green-refactor\", or asks why a passing test proves nothing.",
   "license": "MIT",
-  "words": 2023,
+  "words": 2029,
   "sources": [
    {
     "repo": "obra/superpowers",
@@ -171,6 +1210,273 @@
     "commit": "d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5",
     "license": "MIT",
     "url": "https://github.com/lsy041015/orchestra/blob/d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5/skills/test-driven-development/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "to-spec",
+  "name": "to-spec",
+  "description": "Turn what has already been discussed into a written spec or product requirements document (PRD) that a person or an agent can build from: problem, solution, user stories, implementation and testing decisions, out of scope, open questions. Synthesises the conversation and the codebase instead of starting a new interview. Use when the user says \"write this up as a spec\", \"turn this into a PRD\", \"write the product requirements\", \"document what we agreed\", \"to-spec\" or \"make a spec the agent can build from\" once a plan is settled. Saves a Markdown file; publishes to an issue tracker only when asked. Not for exploring an idea that is still open (grill it first), not for splitting a spec into tasks, and not for a one-line ticket.",
+  "license": "MIT",
+  "words": 1295,
+  "sources": [
+   {
+    "repo": "mattpocock/skills",
+    "path": "skills/engineering/to-spec/SKILL.md",
+    "commit": "84fdeffd12f2ee307994d1eb6feb48173b6e0502",
+    "license": "MIT",
+    "url": "https://github.com/mattpocock/skills/blob/84fdeffd12f2ee307994d1eb6feb48173b6e0502/skills/engineering/to-spec/SKILL.md"
+   },
+   {
+    "repo": "rengwu/wayfinder-maps",
+    "path": "skills/.optional/to-spec/SKILL.md",
+    "commit": "94a3be97d937db06574c15515ad8c0cd23854ffd",
+    "license": "MIT",
+    "url": "https://github.com/rengwu/wayfinder-maps/blob/94a3be97d937db06574c15515ad8c0cd23854ffd/skills/.optional/to-spec/SKILL.md"
+   },
+   {
+    "repo": "panda850819/pandastack",
+    "path": "skills/productivity/to-spec/SKILL.md",
+    "commit": "a757507ec67b32626dd3397484c74cbfa42ad26c",
+    "license": "MIT",
+    "url": "https://github.com/panda850819/pandastack/blob/a757507ec67b32626dd3397484c74cbfa42ad26c/skills/productivity/to-spec/SKILL.md"
+   },
+   {
+    "repo": "mascah/skills",
+    "path": "skills/to-spec/SKILL.md",
+    "commit": "3490744bd9065a67fbff94a731c7386dfd5057a2",
+    "license": "MIT",
+    "url": "https://github.com/mascah/skills/blob/3490744bd9065a67fbff94a731c7386dfd5057a2/skills/to-spec/SKILL.md"
+   },
+   {
+    "repo": "GangJaeYu/harness_loop_full_korean",
+    "path": "skills/prd-generator/SKILL.md",
+    "commit": "72e5abd6c09e07702c74f970574cea1b4a68c08f",
+    "license": "MIT",
+    "url": "https://github.com/GangJaeYu/harness_loop_full_korean/blob/72e5abd6c09e07702c74f970574cea1b4a68c08f/skills/prd-generator/SKILL.md"
+   },
+   {
+    "repo": "jamesrochabrun/skills",
+    "path": "skills/prd-generator/SKILL.md",
+    "commit": "2482c176372299c92af01f8414a67172f324e8db",
+    "license": "MIT",
+    "url": "https://github.com/jamesrochabrun/skills/blob/2482c176372299c92af01f8414a67172f324e8db/skills/prd-generator/SKILL.md"
+   },
+   {
+    "repo": "ognjengt/founder-skills",
+    "path": "skills/prd-generator/SKILL.md",
+    "commit": "a45931cad934dc6243a68f905485467935a4ad9a",
+    "license": "MIT",
+    "url": "https://github.com/ognjengt/founder-skills/blob/a45931cad934dc6243a68f905485467935a4ad9a/skills/prd-generator/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "using-git-worktrees",
+  "name": "using-git-worktrees",
+  "description": "Set up an isolated git worktree for a task - detect whether you are already in one, use the host's own worktree feature if it has one, otherwise run git worktree add into an ignored location, install dependencies and confirm a clean test baseline before any change. Use when starting a feature or plan that should not disturb the user's current checkout, when running parallel agents on separate branches, or when the user says \"use a worktree\", \"isolate this work\", \"separate checkout\" or \"don't touch my branch\". Not for finishing, merging or removing a worktree (see finishing-a-development-branch) or for a small edit that can safely stay in place.",
+  "license": "MIT",
+  "words": 1267,
+  "sources": [
+   {
+    "repo": "obra/superpowers",
+    "path": "skills/using-git-worktrees/SKILL.md",
+    "commit": "44c9b2d6e889982ac18c27d05a19fefe335194e1",
+    "license": "MIT",
+    "url": "https://github.com/obra/superpowers/blob/44c9b2d6e889982ac18c27d05a19fefe335194e1/skills/using-git-worktrees/SKILL.md"
+   },
+   {
+    "repo": "lsy041015/orchestra",
+    "path": "skills/using-git-worktrees/SKILL.md",
+    "commit": "d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5",
+    "license": "MIT",
+    "url": "https://github.com/lsy041015/orchestra/blob/d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5/skills/using-git-worktrees/SKILL.md"
+   },
+   {
+    "repo": "cheng6563/litepowers",
+    "path": "skills/git-worktrees/SKILL.md",
+    "commit": "0ac11c94da5701389e645e168389b359e44f4849",
+    "license": "MIT",
+    "url": "https://github.com/cheng6563/litepowers/blob/0ac11c94da5701389e645e168389b359e44f4849/skills/git-worktrees/SKILL.md"
+   },
+   {
+    "repo": "jamesrochabrun/skills",
+    "path": "skills/git-worktrees/SKILL.md",
+    "commit": "2482c176372299c92af01f8414a67172f324e8db",
+    "license": "MIT",
+    "url": "https://github.com/jamesrochabrun/skills/blob/2482c176372299c92af01f8414a67172f324e8db/skills/git-worktrees/SKILL.md"
+   },
+   {
+    "repo": "tapway/tapway-superpowers",
+    "path": "skills/git-worktrees/SKILL.md",
+    "commit": "775a7b0ebe5e6433ef67d90270ee00b1a3cb2988",
+    "license": "MIT",
+    "url": "https://github.com/tapway/tapway-superpowers/blob/775a7b0ebe5e6433ef67d90270ee00b1a3cb2988/skills/git-worktrees/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "verification-before-completion",
+  "name": "verification-before-completion",
+  "description": "Gate every claim that work is done, fixed, passing or ready on fresh evidence - run the check that proves the claim, read its output and exit code, and report only what it shows. Use before saying work is complete, before committing, pushing or opening a pull request, before marking a task done or starting the next, and whenever a worker or subagent reports success. Triggers include \"is it done\", \"does it pass\", \"ready to merge\", \"did that work\", and the urge to write \"should work now\". Covers tests, builds, linters, file edits, migrations, bug fixes, requirement checks and delegated work. Not for choosing what to test (see test-driven-development) or finding a cause (see systematic-debugging).",
+  "license": "MIT",
+  "words": 1318,
+  "sources": [
+   {
+    "repo": "obra/superpowers",
+    "path": "skills/verification-before-completion/SKILL.md",
+    "commit": "44c9b2d6e889982ac18c27d05a19fefe335194e1",
+    "license": "MIT",
+    "url": "https://github.com/obra/superpowers/blob/44c9b2d6e889982ac18c27d05a19fefe335194e1/skills/verification-before-completion/SKILL.md"
+   },
+   {
+    "repo": "lsy041015/orchestra",
+    "path": "skills/verification-before-completion/SKILL.md",
+    "commit": "d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5",
+    "license": "MIT",
+    "url": "https://github.com/lsy041015/orchestra/blob/d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5/skills/verification-before-completion/SKILL.md"
+   },
+   {
+    "repo": "j0hanz/squad-agents",
+    "path": "skills/verification-before-completion/SKILL.md",
+    "commit": "af44079009dd3f21dc2f4fd3c18807b0d2978d73",
+    "license": "MIT",
+    "url": "https://github.com/j0hanz/squad-agents/blob/af44079009dd3f21dc2f4fd3c18807b0d2978d73/skills/verification-before-completion/SKILL.md"
+   },
+   {
+    "repo": "SpikeboyIL/claude-code-discipline-pack",
+    "path": "skills/verification-before-completion/SKILL.md",
+    "commit": "58c023a8eb4e6710f7c5ab67ae89a0a87b0a0902",
+    "license": "MIT",
+    "url": "https://github.com/SpikeboyIL/claude-code-discipline-pack/blob/58c023a8eb4e6710f7c5ab67ae89a0a87b0a0902/skills/verification-before-completion/SKILL.md"
+   },
+   {
+    "repo": "sitien173/superpowers-ccg",
+    "path": "skills/verifying-before-completion/SKILL.md",
+    "commit": "0d4e1d63ff6351a26d0990e21f4ad640af16d9fd",
+    "license": "MIT",
+    "url": "https://github.com/sitien173/superpowers-ccg/blob/0d4e1d63ff6351a26d0990e21f4ad640af16d9fd/skills/verifying-before-completion/SKILL.md"
+   },
+   {
+    "repo": "thepragmaticbear/bearpaws",
+    "path": "skills/verification-before-completion/SKILL.md",
+    "commit": "9141dd043814d5e5c292d5d9c619adbdffdc4a05",
+    "license": "MIT",
+    "url": "https://github.com/thepragmaticbear/bearpaws/blob/9141dd043814d5e5c292d5d9c619adbdffdc4a05/skills/verification-before-completion/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "writing-plans",
+  "name": "writing-plans",
+  "description": "Turn an agreed design or spec into an implementation plan that an engineer or agent with none of your context can follow without guessing - exact files, signatures, tests with expected results, verification commands, and the decisions only you can make. Use when there is a spec or settled requirements for a task with several steps and you are about to touch code, or when the user says \"write a plan\", \"implementation plan\", \"break this into tasks\" or \"plan this out\". Skip it for an obvious one-file change. Not for designing (use brainstorming), for carrying a plan out (use executing-plans), or for open-ended research.",
+  "license": "MIT",
+  "words": 1237,
+  "sources": [
+   {
+    "repo": "obra/superpowers",
+    "path": "skills/writing-plans/SKILL.md",
+    "commit": "44c9b2d6e889982ac18c27d05a19fefe335194e1",
+    "license": "MIT",
+    "url": "https://github.com/obra/superpowers/blob/44c9b2d6e889982ac18c27d05a19fefe335194e1/skills/writing-plans/SKILL.md"
+   },
+   {
+    "repo": "VictorStochero/fluxo-orca",
+    "path": "skills/writing-plans/SKILL.md",
+    "commit": "5d75005e3bf1c104b0124f0e218f0ccb8ecaf70b",
+    "license": "MIT",
+    "url": "https://github.com/VictorStochero/fluxo-orca/blob/5d75005e3bf1c104b0124f0e218f0ccb8ecaf70b/skills/writing-plans/SKILL.md"
+   },
+   {
+    "repo": "lsy041015/orchestra",
+    "path": "skills/writing-plans/SKILL.md",
+    "commit": "d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5",
+    "license": "MIT",
+    "url": "https://github.com/lsy041015/orchestra/blob/d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5/skills/writing-plans/SKILL.md"
+   },
+   {
+    "repo": "gylove1994/superpowers-deepseek-v4",
+    "path": "skills/writing-plans/SKILL.md",
+    "commit": "ccdc4eb230ff00a0759bc7ef6bd9ef484c40db7c",
+    "license": "MIT",
+    "url": "https://github.com/gylove1994/superpowers-deepseek-v4/blob/ccdc4eb230ff00a0759bc7ef6bd9ef484c40db7c/skills/writing-plans/SKILL.md"
+   },
+   {
+    "repo": "mingchao-king/superprogramming",
+    "path": "skills/writing-plans/SKILL.md",
+    "commit": "5dff17fcb476b85ca8102c3ab7dc92a22d0b771e",
+    "license": "MIT",
+    "url": "https://github.com/mingchao-king/superprogramming/blob/5dff17fcb476b85ca8102c3ab7dc92a22d0b771e/skills/writing-plans/SKILL.md"
+   },
+   {
+    "repo": "thepragmaticbear/bearpaws",
+    "path": "skills/writing-plans/SKILL.md",
+    "commit": "9141dd043814d5e5c292d5d9c619adbdffdc4a05",
+    "license": "MIT",
+    "url": "https://github.com/thepragmaticbear/bearpaws/blob/9141dd043814d5e5c292d5d9c619adbdffdc4a05/skills/writing-plans/SKILL.md"
+   }
+  ],
+  "refactored": "2026-10-20"
+ },
+ {
+  "slug": "writing-skills",
+  "name": "writing-skills",
+  "description": "Write, edit or review an agent skill (a SKILL.md file) so it triggers when it should and changes what the agent does. Covers deciding whether guidance belongs in a skill at all, the description, the body, testing against a no-skill baseline, tuning triggers, and editing an existing skill safely. Use when the user says \"write a skill\", \"make this a skill\", \"turn this workflow into a SKILL.md\", \"my skill never triggers\", \"improve or review this skill\", or asks how to word a skill description. Not for project instruction files, one-off prompts, or performing the task a skill describes.",
+  "license": "MIT",
+  "words": 1792,
+  "sources": [
+   {
+    "repo": "obra/superpowers",
+    "path": "skills/writing-skills/SKILL.md",
+    "commit": "44c9b2d6e889982ac18c27d05a19fefe335194e1",
+    "license": "MIT",
+    "url": "https://github.com/obra/superpowers/blob/44c9b2d6e889982ac18c27d05a19fefe335194e1/skills/writing-skills/SKILL.md"
+   },
+   {
+    "repo": "langfuse/skills",
+    "path": ".cursor/skills/skill-creator/SKILL.md",
+    "commit": "4a77f3a0c1a15c6e1e62d0e060e0eabe74ad5bda",
+    "license": "MIT",
+    "url": "https://github.com/langfuse/skills/blob/4a77f3a0c1a15c6e1e62d0e060e0eabe74ad5bda/.cursor/skills/skill-creator/SKILL.md"
+   },
+   {
+    "repo": "netlify/context-and-tools",
+    "path": ".claude/skills/skill-creator/SKILL.md",
+    "commit": "132eadc5655f2043620ca2b8c294aa23e9d375b0",
+    "license": "MIT",
+    "url": "https://github.com/netlify/context-and-tools/blob/132eadc5655f2043620ca2b8c294aa23e9d375b0/.claude/skills/skill-creator/SKILL.md"
+   },
+   {
+    "repo": "rengwu/wayfinder-maps",
+    "path": "skills/.optional/writing-great-skills/SKILL.md",
+    "commit": "94a3be97d937db06574c15515ad8c0cd23854ffd",
+    "license": "MIT",
+    "url": "https://github.com/rengwu/wayfinder-maps/blob/94a3be97d937db06574c15515ad8c0cd23854ffd/skills/.optional/writing-great-skills/SKILL.md"
+   },
+   {
+    "repo": "vadimvitvickiy/vv-agent-kit",
+    "path": "skills/writing-skills/SKILL.md",
+    "commit": "a4771b1769092d155c9c2a603284ce4f5270fd67",
+    "license": "MIT",
+    "url": "https://github.com/vadimvitvickiy/vv-agent-kit/blob/a4771b1769092d155c9c2a603284ce4f5270fd67/skills/writing-skills/SKILL.md"
+   },
+   {
+    "repo": "lsy041015/orchestra",
+    "path": "skills/writing-skills/SKILL.md",
+    "commit": "d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5",
+    "license": "MIT",
+    "url": "https://github.com/lsy041015/orchestra/blob/d23927aa31b1fcd1e2b2c2ac44c5e53136e27dc5/skills/writing-skills/SKILL.md"
+   },
+   {
+    "repo": "jdforsythe/forge",
+    "path": "skills/skill-creator/SKILL.md",
+    "commit": "b192c5c3779ec6696e4ef258c4b9b631ba61bcbb",
+    "license": "MIT",
+    "url": "https://github.com/jdforsythe/forge/blob/b192c5c3779ec6696e4ef258c4b9b631ba61bcbb/skills/skill-creator/SKILL.md"
    }
   ],
   "refactored": "2026-10-20"
