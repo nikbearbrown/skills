@@ -1,5 +1,7 @@
 # Squidward’s Brewery: fictional craft brewery survey
 
+![Squidward’s Brewery: a painted blue squid badge and navy letterpress wordmark on cream](../assets/squidwards-brand/brewery-lockup.svg)
+
 > **Worked example.** The brewery and all 100 records are fictional. [Reproduce the analysis](squidwards-brewery-example.md).
 
 ## Findings at a glance

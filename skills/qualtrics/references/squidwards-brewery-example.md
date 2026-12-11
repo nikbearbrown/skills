@@ -1,6 +1,12 @@
 # Squidward’s Brewery: fictional New England example
 
+![Squidward’s Brewery: a painted blue squid badge and navy letterpress wordmark on cream](../assets/squidwards-brand/brewery-lockup.svg)
+
 Squidward’s is an invented small craft brewery. This repository uses fictional inputs, not any real brewery’s results. The software works with an authorized survey export and its verified codebook.
+
+![Painted wooden squid figurine beside a miniature blue New England taproom](../assets/squidwards-brand/taproom-hero.webp)
+
+The brewery and its artwork are an unofficial teaching example. [Brand assets and typography](../assets/squidwards-brand/README.md).
 
 **Try the import:** Download [the ready-to-upload TXT](../assets/squidwards-qualtrics-import.txt) and import it into a new, unpublished Qualtrics Survey. Use the [instrument JSON](../assets/squidwards-survey.json) to regenerate it. The TXT doesn’t carry builder settings. Make None exclusive, check the preview, and do not collect actual responses with this demo.
 
