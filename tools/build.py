@@ -34,7 +34,10 @@ for slug in sorted(os.listdir(os.path.join(ROOT, 'skills'))):
     try: src = json.load(open(os.path.join(d, 'sources.json')))
     except Exception: bad('no sources.json'); src = {'derivedFrom': []}
     if not os.path.exists(os.path.join(d, 'SOURCES.md')): bad('no SOURCES.md')
-    if not src['derivedFrom']: bad('cites no sources')
+    original = src.get('origin') == 'original'
+    if not src['derivedFrom'] and not original: bad('cites no sources')
+    if original and (not src.get('references') or any(not ref.get('label') or not ref.get('url', '').startswith('https://') for ref in src['references'])):
+        bad('original skill needs traceable HTTPS reference documentation')
     for s in src['derivedFrom']:
         for k in ('repo', 'commit', 'license', 'sha256'):
             if not s.get(k): bad(f"source {s.get('repo')} missing {k}")
@@ -48,7 +51,7 @@ if errors:
 if CHECK:
     print(f'{len(index)} skills OK (check only, nothing written)'); sys.exit(0)
 json.dump(index, open(os.path.join(ROOT, 'index.json'), 'w'), indent=1, ensure_ascii=False)
-lines = ['# Notice', '', 'The skills in this repository are rewrites. Each was refactored from the third-party skills listed below, all under permissive licenses, and each skill\'s `SOURCES.md` says exactly what was taken from which source. The notices below are reproduced as the licenses require.', '']
+lines = ['# Notice', '', 'This repository includes original skills and rewrites. Rewritten skills use the permissively licensed third-party sources listed below, and each skill\'s `SOURCES.md` says exactly what was taken from which source. The notices below are reproduced as the licenses require.', '']
 for repo, v in sorted(notice.items()):
     lines += [f'## {repo}', '', f"License: {v['license']}", f"{v['copyright']}" if v['copyright'] else '', f"Used in: {', '.join('`'+s+'`' for s in sorted(set(v['skills'])))}", f'Source: https://github.com/{repo}', '']
 open(os.path.join(ROOT, 'NOTICE.md'), 'w').write('\n'.join(lines))

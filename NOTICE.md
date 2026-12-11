@@ -1,6 +1,6 @@
 # Notice
 
-The skills in this repository are rewrites. Each was refactored from the third-party skills listed below, all under permissive licenses, and each skill's `SOURCES.md` says exactly what was taken from which source. The notices below are reproduced as the licenses require.
+This repository includes original skills and rewrites. Rewritten skills use the permissively licensed third-party sources listed below, and each skill's `SOURCES.md` says exactly what was taken from which source. The notices below are reproduced as the licenses require.
 
 ## B16B1RD/bb-writ
 

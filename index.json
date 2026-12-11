@@ -869,6 +869,15 @@
   "refactored": "2026-10-20"
  },
  {
+  "slug": "qualtrics",
+  "name": "qualtrics",
+  "description": "Audit or design a survey, explain the changes, and generate an Advanced TXT questionnaire that Northeastern Qualtrics can import as an unpublished draft. Use for workshop feedback, evaluations, questionnaires, scale and checkbox reviews, codebooks, survey previews, response exports, and reproducible survey reports.",
+  "license": "MIT",
+  "words": 829,
+  "sources": [],
+  "refactored": "2026-12-11"
+ },
+ {
   "slug": "receiving-code-review",
   "name": "receiving-code-review",
   "description": "Handle review feedback with technical rigor - verify each comment against the code before acting on it, ask about anything unclear, and push back with evidence when it is wrong. Use when review comments, a pull request review or reviewer findings arrive, before implementing any suggestion, and especially when feedback looks unclear or questionable. Not for writing a review.",

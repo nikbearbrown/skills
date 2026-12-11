@@ -4,7 +4,7 @@ Claude skills, audited and rewritten.
 
 Most skills in the wild are copies of copies: someone finds one, clones it into their repo, and the next person clones that. The same skill turns up dozens of times, usually with a few edits, a different name, a missing companion file, or a number nobody measured. This repository holds one canonical version of each useful skill, built from the best of the versions that exist, with every source cited.
 
-**Each skill here is a rewrite, not a copy.** Open `skills/<name>/SOURCES.md` to see which repositories it came from (at which commit), what was taken from each, what was changed or dropped, and what was wrong with the sources.
+**Skills here are original implementations or rewrites, not copies.** Open `skills/<name>/SOURCES.md` to see the provenance and references. Rewrites cite source repository commits, what was retained, and what changed.
 
 Browse them, with search and the full text of each, at **https://www.bearbrown.co/skills**.
 
@@ -25,6 +25,7 @@ Browse them, with search and the full text of each, at **https://www.bearbrown.c
 | [`improve-codebase-architecture`](skills/improve-codebase-architecture/SKILL.md) | Survey an existing codebase for architectural friction and turn it into a short, ranked list of deepening candidates (shallow modules, pass-through layers, scattered knowledge, leaked ordering or error rules, code that is hard to test through its interface), then work through the one the user picks |
 | [`performing-code-review`](skills/performing-code-review/SKILL.md) | Review a diff, branch, pull request or set of files as the reviewer - pin the exact change and its base, check it against the spec and the repo's own standards, find real defects that have a reachable trigger, verify every finding against the code, and report severity-ordered findings plus what was not checked |
 | [`prototype`](skills/prototype/SKILL.md) | Build a throwaway prototype that answers one design question before the real build - whether a state model or piece of logic holds up on awkward cases, what a screen could look like, or whether a library, API or approach behaves the way you need |
+| [`qualtrics`](skills/qualtrics/SKILL.md) | Audit or design a survey, explain the changes, and generate an Advanced TXT questionnaire that Northeastern Qualtrics can import as an unpublished draft |
 | [`receiving-code-review`](skills/receiving-code-review/SKILL.md) | Handle review feedback with technical rigor - verify each comment against the code before acting on it, ask about anything unclear, and push back with evidence when it is wrong |
 | [`requesting-code-review`](skills/requesting-code-review/SKILL.md) | Get a change independently reviewed against its requirements before it moves on |
 | [`research`](skills/research/SKILL.md) | Investigate a bounded question against primary sources (official docs, source code, specifications, original papers, first-party data) and report findings in which each consequential claim is cited, dated or versioned, and marked as stated by a source, inferred, or unconfirmed |
