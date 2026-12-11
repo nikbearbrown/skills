@@ -2,6 +2,8 @@
 
 Squidward’s is an invented small craft brewery. This repository uses fictional inputs, not any real brewery’s results. The software works with an authorized survey export and its verified codebook.
 
+**Try the import:** Download [the ready-to-upload TXT](../assets/squidwards-qualtrics-import.txt) and import it into a new, unpublished Qualtrics Survey. Use the [instrument JSON](../assets/squidwards-survey.json) to regenerate it. The TXT doesn’t carry builder settings. Make None exclusive, check the preview, and do not collect actual responses with this demo.
+
 ## What people answered
 
 Run the notebook or analyzer with the [fictional CSV](../assets/squidwards-fictional-export.csv) and [analysis plan](../assets/squidwards-analysis-plan.json). Inspect the ordered response distributions, barrier counts, and optional-comment count. Each question has its own applicable denominator; “Not sure,” “Not applicable,” and blanks are not the same. Use the output to pick one programming or service change to test, not to claim that a preference caused visits or spending.
