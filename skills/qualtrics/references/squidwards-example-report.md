@@ -1,5 +1,7 @@
 # Squidward’s Brewery: fictional craft brewery survey
 
+> **Current edition:** The Qualtrics skill now has its own [`qualtrics` repository](https://github.com/nikbearbrown/qualtrics). [Open the complete report, PDF, and Colab notebook](https://github.com/nikbearbrown/qualtrics/blob/main/references/squidwards-brewery-example.md).
+
 ![Squidward’s Brewery: a painted blue squid badge and navy letterpress wordmark on cream](../assets/squidwards-brand/brewery-lockup.svg)
 
 > **Worked example.** The brewery and all 100 records are fictional. [Reproduce the analysis](squidwards-brewery-example.md).

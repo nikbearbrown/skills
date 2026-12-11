@@ -1,5 +1,7 @@
 # Squidward’s Brewery: fictional New England example
 
+> **Current edition:** The Qualtrics skill now has its own [`qualtrics` repository](https://github.com/nikbearbrown/qualtrics). [Open the complete report, PDF, and Colab notebook](https://github.com/nikbearbrown/qualtrics/blob/main/references/squidwards-brewery-example.md).
+
 ![Squidward’s Brewery: a painted blue squid badge and navy letterpress wordmark on cream](../assets/squidwards-brand/brewery-lockup.svg)
 
 Squidward’s is an invented small craft brewery. This repository uses fictional inputs, not any real brewery’s results. The software works with an authorized survey export and its verified codebook.
