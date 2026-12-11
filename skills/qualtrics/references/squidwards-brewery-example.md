@@ -8,7 +8,7 @@ Squidward’s is an invented small craft brewery. This repository uses fictional
 
 Run the notebook or analyzer with the [fictional CSV](../assets/squidwards-fictional-export.csv) and [analysis plan](../assets/squidwards-analysis-plan.json). Inspect the ordered response distributions, barrier counts, and optional-comment count. Each question has its own applicable denominator; “Not sure,” “Not applicable,” and blanks are not the same. Use the output to pick one programming or service change to test, not to claim that a preference caused visits or spending.
 
-[See the generated example report](squidwards-example-report.md).
+[See the illustrated report, with inline charts and map](squidwards-example-report.md).
 
 ## How the survey was taken
 

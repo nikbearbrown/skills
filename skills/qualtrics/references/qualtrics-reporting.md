@@ -2,7 +2,7 @@
 
 ## Reusable notebook
 
-Use [the reporting notebook](../assets/qualtrics-report-template.ipynb) as an independent run-ready template. It includes the same reporting engine, prefilled with a clearly fictional example. Replace the CSV and analysis-plan path together. Use approved institutional storage and compute for private exports. Do not run a supplied notebook, write into it, reuse its data, or send its survey responses to another service merely to review its design.
+Use [the reporting notebook](../assets/qualtrics-report-template.ipynb) as an independent run-ready template. It includes the same reporting engine and inline figures, prefilled with a clearly fictional example. The CLI and notebook export the same SVG charts under `charts/` beside `survey-report.md`; keep that folder with the report. Use the adjoining text for exact values and accessibility. Add a network-origin map inline only when a separate, approved geographic aggregation is available. Replace the CSV and analysis-plan path together. Use approved institutional storage and compute for private exports. Do not run a supplied notebook, write into it, reuse its data, or send its survey responses to another service merely to review its design.
 
 ## Authorized acquisition
 

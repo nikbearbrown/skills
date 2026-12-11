@@ -239,7 +239,128 @@ def report(path, plan):
         out["items"].append(info)
     return out
 
-def markdown(r):
+def figure(title, subtitle, height, body):
+    from html import escape
+    title, subtitle = escape(title), escape(subtitle)
+    markup = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="840" height="{height}" viewBox="0 0 840 {height}" role="img" aria-labelledby="title desc">',
+        f'<title id="title">{title}</title><desc id="desc">{subtitle} Exact values are listed in the accompanying report.</desc>',
+        '<rect width="100%" height="100%" rx="12" fill="#f7f9fc"/>',
+        '<g font-family="system-ui,sans-serif" fill="#182c42" font-size="15">',
+        f'<text x="26" y="34" font-size="22" font-weight="700">{title}</text>',
+        f'<text x="26" y="61" fill="#40536b">{subtitle}</text>',
+        *body, '</g></svg>']
+    return "\n".join(markup) + "\n"
+
+
+def dots(title, subtitle, rows, unit, maximum, ticks):
+    from html import escape
+    from textwrap import wrap
+    x, width = 320, 376
+    end = 89
+    body = []
+    for label, value in rows:
+        lines = wrap(str(label), 32) or [""]
+        middle = end + max(14, len(lines) * 10)
+        length = x + width * value / maximum
+        for j, line in enumerate(lines):
+            y = middle + 5 + round((j - (len(lines) - 1) / 2) * 18)
+            body.append(f'<text x="26" y="{y}">{escape(line)}</text>')
+        body.extend([
+            f'<line x1="{x}" x2="{length:.2f}" y1="{middle}" y2="{middle}" stroke="#87babc" stroke-width="3"/>',
+            f'<circle cx="{length:.2f}" cy="{middle}" r="6" fill="#005e62"/>',
+            f'<text x="{length + 13:.2f}" y="{middle + 5}" font-weight="700">{value:g}{unit}</text>'])
+        end += max(39, len(lines) * 18 + 17)
+    grid = []
+    for tick in ticks:
+        at = x + width * tick / maximum
+        grid += [f'<line x1="{at}" x2="{at}" y1="80" y2="{end}" stroke="#d0dae5"/>',
+                 f'<text x="{at}" y="{end + 24}" text-anchor="middle" fill="#40536b">{tick:g}{unit}</text>']
+    return figure(title, subtitle, end + 45, grid + body)
+
+
+def completion_chart(completion):
+    from html import escape
+    keys = ("finished", "unfinished", "flag unknown")
+    colors = ("#005e62", "#a34e0e", "#485b76")
+    total = sum(completion.values())
+    body, left = [], 26
+    for label, color in zip(keys, colors):
+        count = completion.get(label, 0)
+        if not count:
+            continue
+        w = 788 * count / total
+        body.append(f'<rect x="{left:.2f}" y="85" width="{w:.2f}" height="30" fill="{color}"/>')
+        left += w
+    y = 145
+    for label, color in zip(keys, colors):
+        if label not in completion:
+            continue
+        count = completion[label]
+        body += [f'<rect x="26" y="{y-13}" width="14" height="14" rx="2" fill="{color}"/>',
+                 f'<text x="51" y="{y}">{escape(label.capitalize())}: {count} ({pct(count, total):g}%)</text>']
+        y += 26
+    return figure("How many records were marked Finished?", f"Normal or offline response records · n = {total}", y + 6, body)
+
+
+def timing_chart(timings):
+    from html import escape
+    peak = max(row["p75_s"] for row in timings.values())
+    magnitude = 10 ** math.floor(math.log10(peak / 4)) if peak else 1
+    step = next(k * magnitude for k in (1, 2, 5, 10) if k * magnitude >= peak / 4)
+    maximum = 4 * step
+    x, width, base = 220, 542, 88
+    scale = lambda s: x + width * s / maximum
+    end = base + 66 * len(timings)
+    body = []
+    for i in range(5):
+        v, at = i * step, scale(i * step)
+        body += [f'<line x1="{at}" x2="{at}" y1="78" y2="{end}" stroke="#d0dae5"/>',
+                 f'<text x="{at}" y="{end + 24}" text-anchor="middle">{v:g} s</text>']
+    for i, (label, row) in enumerate(timings.items()):
+        y = base + i * 66 + 17
+        lo, mid, hi = (row[k] for k in ("p25_s", "median_s", "p75_s"))
+        body += [f'<text x="26" y="{y + 5}">{escape(label.capitalize())} · n = {row["n"]}</text>',
+                 f'<line x1="{scale(lo):.2f}" x2="{scale(hi):.2f}" y1="{y}" y2="{y}" stroke="#548c99" stroke-width="5"/>',
+                 f'<circle cx="{scale(mid):.2f}" cy="{y}" r="6" fill="#005e62"/>',
+                 f'<text x="{x}" y="{y + 24}" fill="#40536b">{lo:g} / {mid:g} / {hi:g} s</text>']
+    return figure("How long was the survey open?", "Recorded elapsed time · dot: median · line: 25th to 75th percentile", end + 42, body)
+
+
+def write_charts(results, dest):
+    """Build figures strictly from already released cells. Return figure keys used in Markdown."""
+    dest.mkdir(parents=True, exist_ok=True)
+    charts = {}
+    for i, item in enumerate(results["items"]):
+        choices = item.get("choices")
+        if item["withheld"] or not choices or not item.get("valid_n"):
+            continue
+        unit = "Share selecting an option" if item["type"] == "multi" else "Distribution of answers"
+        charts[f"item-{i+1}"] = dots(
+            unit, f'Valid answers: n = {item["valid_n"]} · percent of valid item responses',
+            [(c["label"], c["percent"]) for c in choices], "%", 100, (0,25,50,75,100))
+    meta = results.get("metadata", {})
+    if meta.get("completion"):
+        charts["completion"] = completion_chart(meta["completion"])
+    if meta.get("elapsed_by_finished_flag"):
+        charts["elapsed-time"] = timing_chart(meta["elapsed_by_finished_flag"])
+    if meta.get("progress_bands"):
+        bands = meta["progress_bands"]
+        order = ("<25%", "25–<50%", "50–<75%", "75–<100%", "100%", "unknown")
+        total = sum(bands.values())
+        charts["progress"] = dots("How far did records progress?", f"Normal or offline response records · n = {total}",
+                                 [(k, pct(bands[k], total)) for k in order if k in bands],
+                                 "%", 100, (0,25,50,75,100))
+    for name, svg in charts.items():
+        (dest / f"{name}.svg").write_text(svg, encoding="utf-8")
+    return set(charts)
+
+
+def chart_block(key, charts, base, alt):
+    return ["", f"![{alt}]({base}/{key}.svg)", ""] if key in charts else []
+
+
+def markdown(r, charts=(), chart_base="charts"):
     t = [f"# {r['title']}", "", f"Survey version: {r['version']}", "", r["method"], "",
          f"Source SHA-256: `{r['source_sha256']}`"]
     if r.get("withheld"):
@@ -255,6 +376,7 @@ def markdown(r):
     else:
         t += ["- Response rate not reported: comparable attendance and one response per attendee were not established or a count was withheld."]
     t += ["", "### Burden", "Durations measure elapsed time, not necessarily active time. No responses were excluded based on elapsed time."]
+    t += chart_block("elapsed-time", charts, chart_base, "Median elapsed time and the middle half of durations, by completion flag.")
     if d:
         t += [f"- Valid durations: {d['valid_n']}; missing or invalid: {d['missing_or_invalid_n']}.",
               f"- Median: {d['median_s']} s; 25th percentile: {d['p25_s']} s; 75th percentile: {d['p75_s']} s.",
@@ -264,6 +386,8 @@ def markdown(r):
     m = r.get("metadata", {})
     if m:
         t += ["", "### Completion, progress and distribution", m["basis"]]
+        t += chart_block("completion", charts, chart_base, "Counts and shares of normal or offline records by Finished flag.")
+        t += chart_block("progress", charts, chart_base, "Share of normal or offline records in each released survey progress band.")
         if m["available_fields"]:
             t += ["- Operational fields present: " + ", ".join(m["available_fields"]) + "."]
         for key in ("completion", "progress_bands", "channel", "language", "unfinished_last_seen_flow"):
@@ -273,12 +397,13 @@ def markdown(r):
             t += [f"- {name.capitalize()}: median {timing['median_s']} s (P25 {timing['p25_s']} s; P75 {timing['p75_s']} s); timing n={timing['n']}."]
         t += ["Rows or categories with inadequate disclosure-safe evidence are omitted. IP geography does not establish device type or residence."]
     t += ["", "## What people answered", "Percentages use each item's valid denominator. Multi-select percentages can exceed 100% in total."]
-    for q in r["items"]:
+    for i, q in enumerate(r["items"]):
         t += ["", f"### {q['id']}: {q['prompt']}"]
         if q["withheld"]:
             t += ["Withheld: small counts could identify respondents."]
             continue
         t += [f"Valid responses: {q['valid_n']}."]
+        t += chart_block(f"item-{i+1}", charts, chart_base, "Percentage of valid item responses by choice; exact counts follow.")
         if q["missing"]:
             t += ["Non-substantive or missing: " + ", ".join(f"{key.replace('_',' ')} ({v})" for key,v in q["missing"].items()) + "."]
         for c in q.get("choices", []):
@@ -303,7 +428,8 @@ def main():
         r = report(args.export, json.loads(args.plan.read_text(encoding="utf-8-sig")))
         args.out_dir.mkdir(parents=True, exist_ok=True)
         (args.out_dir / "aggregate-results.json").write_text(json.dumps(r, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-        (args.out_dir / "survey-report.md").write_text(markdown(r), encoding="utf-8")
+        charts = write_charts(r, args.out_dir / "charts")
+        (args.out_dir / "survey-report.md").write_text(markdown(r, charts), encoding="utf-8")
     except (OSError, ValueError, TypeError, KeyError, csv.Error) as err:
         ap.error(str(err))
 
